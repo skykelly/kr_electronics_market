@@ -1,0 +1,611 @@
+{
+ "date": "2026-11-29",
+ "collected_at": "2026-11-29T09:39+09:00",
+ "lookback_days": 14,
+ "count": 16,
+ "stats": {
+  "S1": {
+   "queries": 13,
+   "api_items": 2200,
+   "in_window": 1117,
+   "kept": 5,
+   "errors": 0
+  },
+  "S2": {
+   "queries": 14,
+   "api_items": 1400,
+   "in_window": 151,
+   "kept": 0,
+   "errors": 0
+  },
+  "S3": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 64,
+   "kept": 0,
+   "errors": 0
+  },
+  "S4": {
+   "queries": 10,
+   "api_items": 941,
+   "in_window": 25,
+   "kept": 1,
+   "errors": 0
+  },
+  "S5": {
+   "queries": 11,
+   "api_items": 1022,
+   "in_window": 26,
+   "kept": 0,
+   "errors": 0
+  },
+  "S6": {
+   "queries": 11,
+   "api_items": 1100,
+   "in_window": 191,
+   "kept": 1,
+   "errors": 0
+  },
+  "S7": {
+   "queries": 11,
+   "api_items": 1281,
+   "in_window": 287,
+   "kept": 4,
+   "errors": 0
+  },
+  "C1": {
+   "queries": 12,
+   "api_items": 1186,
+   "in_window": 133,
+   "kept": 1,
+   "errors": 0
+  },
+  "C2": {
+   "queries": 12,
+   "api_items": 1048,
+   "in_window": 10,
+   "kept": 0,
+   "errors": 0
+  },
+  "C3": {
+   "queries": 12,
+   "api_items": 1075,
+   "in_window": 22,
+   "kept": 0,
+   "errors": 0
+  },
+  "C4": {
+   "queries": 12,
+   "api_items": 1239,
+   "in_window": 164,
+   "kept": 0,
+   "errors": 0
+  },
+  "C5": {
+   "queries": 12,
+   "api_items": 1057,
+   "in_window": 52,
+   "kept": 0,
+   "errors": 0
+  },
+  "C6": {
+   "queries": 40,
+   "api_items": 1998,
+   "in_window": 25,
+   "kept": 0,
+   "errors": 0
+  },
+  "O1": {
+   "queries": 13,
+   "api_items": 1800,
+   "in_window": 960,
+   "kept": 0,
+   "errors": 0
+  },
+  "O2": {
+   "queries": 22,
+   "api_items": 1965,
+   "in_window": 194,
+   "kept": 1,
+   "errors": 0
+  },
+  "O3": {
+   "queries": 22,
+   "api_items": 1967,
+   "in_window": 270,
+   "kept": 0,
+   "errors": 0
+  },
+  "O4": {
+   "queries": 12,
+   "api_items": 998,
+   "in_window": 27,
+   "kept": 0,
+   "errors": 0
+  },
+  "X1": {
+   "queries": 5,
+   "api_items": 600,
+   "in_window": 213,
+   "kept": 2,
+   "errors": 0
+  },
+  "X2": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 58,
+   "kept": 0,
+   "errors": 0
+  },
+  "X3": {
+   "queries": 5,
+   "api_items": 600,
+   "in_window": 171,
+   "kept": 0,
+   "errors": 0
+  },
+  "X4": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 36,
+   "kept": 1,
+   "errors": 0
+  }
+ },
+ "items": [
+  {
+   "url": "https://www.mediapen.com/news/view/1140837",
+   "naver_url": "https://www.mediapen.com/news/view/1140837",
+   "title": "스펙 경쟁에서 구독·AI 경험으로…수익 모델 전환 나선 가전 '양강'",
+   "desc": "가전은 전통적으로 이사나 혼수 수요, 계절적 요인에 따라 실적 부침이 심한 산업으로 꼽혀왔다. 삼성전자와 LG전자는 이러한 한계를 극복하기 위해 냉난방공조(HVAC), 자동차 전장, 상업용 디스플레이 등 B2B 영역에...",
+   "published": "2026-11-29T09:36+09:00",
+   "host": "www.mediapen.com",
+   "questions": [
+    "S1",
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독",
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 실적",
+    "삼성전자 방문케어"
+   ],
+   "also": [],
+   "cues": [
+    "구독"
+   ],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.etnews.com/20261127000238",
+   "naver_url": "https://n.news.naver.com/mnews/article/030/0003490920?sid=105",
+   "title": "3분기 월 가계 정보통신비 첫 18만원 초과…200만원 넘는 스마트폰·AI 영...",
+   "desc": "여기에 가계 정보통신비에서 가장 가파르게 상승했던 생성형AI 구독 비용도 전반적인 통신비 지출 확대를... 실제 올해 3분기에는 삼성전자와 애플의 프리미엄 스마트폰 출시가 집중됐다. 삼성전자의 경우 8월 갤럭시...",
+   "published": "2026-11-29T09:31+09:00",
+   "host": "www.etnews.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.harpersbazaar.co.kr/article/1913653",
+   "naver_url": "https://www.harpersbazaar.co.kr/article/1913653",
+   "title": "TV도 취향이 될 수 있을까? 삼성전자가 그리는 디자인의 미래",
+   "desc": "갈라티코의 작업 〈Reality, Machine Washable〉은 비스포크 AI 콤보에서 시작한다. 빨래에 쓰던 시간이 자유로운... 협업해 이탈리아 신진 아티스트 14팀이 완성한 프로젝트다. 이 프로젝트에서 알 수 있듯 삼성전자의...",
+   "published": "2026-11-29T09:00+09:00",
+   "host": "www.harpersbazaar.co.kr",
+   "questions": [
+    "S4"
+   ],
+   "queries": [
+    "삼성전자 비스포크 협업"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S4"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261127_0003886336",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014351074?sid=101",
+   "title": "\"삼성전자 7만원·SK하이닉스 20만원은 과도\"…전문가가 본 반도체주 전...",
+   "desc": "인공지능(AI) 수요와 2028년 실적에 대한 우려로 급락한 가운데 시장에서 제기되는 '삼성전자 7만원, SK하이닉스 20만원' 전망은 지나치게 비관적이라는 분석이 나왔다. 26일 구독자 273만명을 보유한 유튜브 채널...",
+   "published": "2026-11-29T08:30+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S7"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "http://www.inews24.com/view/2031480",
+   "naver_url": "https://n.news.naver.com/mnews/article/031/0001079308?sid=101",
+   "title": "\"전국 오디오광 다 모였다\"⋯'오디오 엑스포 서울' 인산인해 [르포]",
+   "desc": "일반적인 가전 전시회와 달리 호텔 객실을 청음 공간으로 활용한 것이 특징이다. 관람객들은 방마다 설치된... 이날 삼성전자 자회사 하만이 마련한 JBL 신제품 출시 청음회에도 참석했다. 청음에 사용된 제품은 한 쌍의...",
+   "published": "2026-11-29T07:01+09:00",
+   "host": "www.inews24.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 신제품",
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "C",
+   "similar": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6368567",
+   "naver_url": "https://n.news.naver.com/mnews/article/421/0009315607?sid=101",
+   "title": "'실탄 215조' 삼성, M&A 조직 격상…추가 '빅딜' 속도 낸다",
+   "desc": "반도체와 비(非)반도체 사업 간 실적 격차가 커진 점도 새로운 성장동력 확보에 힘을 싣는 배경으로... 것이 아니라 삼성전자의 반도체, AI, 모바일, 가전 사업과 시너지를 낼 수 있는 기업을 확보해야 한다\"고 말했다.",
+   "published": "2026-11-29T07:00+09:00",
+   "host": "www.news1.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 실적",
+    "삼성전자 가전 전략 발표",
+    "삼성전자 가전 조직 개편 생활가전"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261127168500030?input=1195m",
+   "naver_url": "https://n.news.naver.com/mnews/article/001/0016469133?sid=101",
+   "title": "대형마트 '보루' 신선식품도 이커머스 약진…마트도 온라인 보강",
+   "desc": "식품 다음으로 매출 비중이 높은 생활·가정(18.1%), 가전·전자(15.3%)의 매출 증가율은 각각 10.3%, 3.4%를 기록했다. 같은 기간 온라인 전체 매출 증가율은 10.9%로 식품 매출 증가율이 6.3%포인트 높았다. 반면 오프라인...",
+   "published": "2026-11-29T07:00+09:00",
+   "host": "www.yna.co.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6365961",
+   "naver_url": "https://n.news.naver.com/mnews/article/421/0009315598?sid=101",
+   "title": "\"밥솥 기술로 가습기 만들고 보일러 기술로 온수매트 만든다\"",
+   "desc": "29일 가전업계에 따르면 쿠쿠는 이달 압력밥솥 제어 기술을 활용한 가열식 가습기를 출시했다. 압력밥솥은... 쿠쿠는 앞서 전기밥솥 기술을 응용해 전기레인지 사업을 전개한 데 이어 전자레인지와 식기세척기...",
+   "published": "2026-11-29T06:35+09:00",
+   "host": "www.news1.kr",
+   "questions": [
+    "O2"
+   ],
+   "queries": [
+    "쿠쿠전자 신제품",
+    "쿠쿠전자 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://biz.chosun.com/it-science/ict/2026/11/29/JLAR5WRGKFE6ZMMWWN2PRM2T4M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "naver_url": "https://n.news.naver.com/mnews/article/366/0001207939?sid=105",
+   "title": "삼성전자, 로봇 다리·손·두뇌 원천 기술 확보… “생산현장에 우선 상...",
+   "desc": "해당 기술이 가장 먼저 쓰일 곳으로는 반도체, 가전 등 생산라인이 거론된다. 제조 현장은 작업과 환경이... 특허 출원은 기술 방향을 보여줄 뿐 제품 출시를 뜻하지는 않는다. 삼성전자에 정통한 관계자는 “휴머노이드...",
+   "published": "2026-11-29T06:00+09:00",
+   "host": "biz.chosun.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0102_202611290546492152",
+   "naver_url": "https://n.news.naver.com/mnews/article/052/0002439517?sid=101",
+   "title": "\"김치 사 먹겠다\"는 집만 40%...달라지는 김장철 풍경",
+   "desc": "// 다른 종류의 김치를 사서 먹어볼 생각이에요.] 일부 김치 업체에선 온라인 판매 비중이 절반을 넘겼고... 한 소형가전 회사가 내놓은 김치냉장고는 일반적인 김치냉장고보다 용량이 절반 넘게 작은데, 지난해보다 10% 넘게...",
+   "published": "2026-11-29T05:46+09:00",
+   "host": "www.ytn.co.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261127_0003886384",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014350971?sid=101",
+   "title": "삼성전자·하이닉스 급락에도 매수 기회?…지금 주목할 투자 신호",
+   "desc": "지난 27일 구독자 129만명의 유튜브 채널 '전인구경제연구소'에 출연한 차영주 와이즈경제연구소 소장은... AI) 데이터센터 건설 지연 우려에 대해서도 반도체 수요가 여전히 충분하다고 평가했다. 그는 \"삼성전자와...",
+   "published": "2026-11-29T00:10+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S7"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sedaily.com/article/20120131?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/011/0004687151?sid=104",
+   "title": "AI 하락론자도 공매도 청산, 주가 바닥 찍었나 [트럼프 스톡커]",
+   "desc": "경고하며 삼성전자(005930)와 SK하이닉스의 목표주가를 하향 조정했다. 이번주 필라델피아반도체지수의 9.5... 현장 이야기와 현안 분석을 전달하는 코너입니다. 구독하시면 유익한 미국 소식을 받아보실 수 있습니다.",
+   "published": "2026-11-28T13:41+09:00",
+   "host": "www.sedaily.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "http://coinreaders.com/274153",
+   "naver_url": "http://coinreaders.com/274153",
+   "title": "[AI 소비생활] 알파벳 한 글자에 수십만 원…AI 비교표로 호갱 피한다",
+   "desc": "글로벌 스마트 소비 트렌드 분석에 따르면 알뜰 소비자들은 후보 모델명을 생성형 AI에 넣어 스펙 비교표부... 한국소비자원의 가전제품 구매 가이드도 온라인으로 가전·IT 기기를 살 때 모델 코드와 정식 AS 보증을...",
+   "published": "2026-11-28T13:28+09:00",
+   "host": "coinreaders.com",
+   "questions": [
+    "X4"
+   ],
+   "queries": [
+    "한국소비자원 가전 비교"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261127_0003886655",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014350576?sid=101",
+   "title": "거세지는 中 추격·원가 압박…삼성·LG, '빌딩·AI 데이터센터' B2B로 돌...",
+   "desc": "삼성전자, 생활가전·공조 사업 분리…빌딩 솔루션 강화 28일 업계에 따르면 삼성전자는 지난 26일 디바이스경험(DX)부문 조직개편을 통해 생활가전(DA)사업부를 생활가전(HA)사업팀과 냉난방공조(HVAC)사업팀 체제로...",
+   "published": "2026-11-28T12:00+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S1",
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독",
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 조직 개편 생활가전"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1",
+    "S7"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://sports.donga.com/economy/article/all/20261117/135028911/1",
+   "naver_url": "https://n.news.naver.com/mnews/article/382/0001305248?sid=101",
+   "title": "롯데하이마트, 삼성라이온즈 우승 기념 가전 할인",
+   "desc": "롯데하이마트가 프로야구단 삼성 라이온즈의 한국시리즈 우승을 기념해 23일까지 ‘라이온즈 우승 기념 삼성전자 대축제’와 연계한 단독 할인 행사(사진)를 연다. 먼저 전국 오프라인 매장에서 냉장고, 김치냉장고, TV...",
+   "published": "2026-11-17T11:47+09:00",
+   "host": "sports.donga.com",
+   "questions": [
+    "S6"
+   ],
+   "queries": [
+    "삼성전자 가전 행사 할인",
+    "삼성전자 가전 혜택 포인트"
+   ],
+   "also": [],
+   "cues": [
+    "할인"
+   ],
+   "q_title": [
+    "S6"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "롯데하이마트, 삼성라이온즈 우승 기념 가전 할인｜스포츠동아",
+    "롯데하이마트, 삼성라이온즈 우승 기념 가전 할인 정정욱 기자 입력 2026-11-17 11:46",
+    "[스포츠동아 정정욱 기자] 롯데하이마트가 프로야구단 삼성 라이온즈의 한국시리즈 우승을 기념해 23일까지 ‘라이온즈 우승 기념 삼성전자 대축제’와 연계한 단독 할인 행사(사진)를 연다.",
+    "먼저 전국 오프라인 매장에서 냉장고, 김치냉장고, TV, 세탁기 등 14개 인기 행사상품을 대상으로 12만 원을 추가로 할인한다",
+    "삼성 제휴카드 할인 혜택을 기존 최대 5%에서 6%로 1%포인트 높였다",
+    "삼성전자가 전 유통 채널에서 진행하는 공통 혜택도 제공한다는 게 회사 측 설명이다."
+   ],
+   "og_date": "2026-11-17T11:46:43+09:00"
+  },
+  {
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/15/2026111550014.html",
+   "naver_url": "https://biz.newdaily.co.kr/site/data/html/2026/11/15/2026111550014.html",
+   "title": "삼성전자, 'CES 2027' 혁신상 19개 수상...최고 혁신상 4개",
+   "desc": "삼성전자는 영상디스플레이 13개, 생활가전 1개, 모바일 2개, 반도체 3개 등 총 19개의 혁신상을 수상했다.... 영상디스플레이 부문에서는 최고 혁신상 2개와 함께 2027년형 TV, 사운드바, 모니터 등 신제품과 서비스가...",
+   "published": "2026-11-15T09:40+09:00",
+   "host": "biz.newdaily.co.kr",
+   "questions": [
+    "C1",
+    "C3",
+    "O1",
+    "O3",
+    "S1",
+    "S2",
+    "S5",
+    "S6",
+    "S7",
+    "X1",
+    "X2",
+    "X4"
+   ],
+   "queries": [
+    "AI 표시 기준 가전",
+    "SK매직 출시",
+    "SK매직 팝업",
+    "SK인텔릭스 출시",
+    "가전 구매 조건 조사",
+    "가전 온라인 비중",
+    "가전 판매 통계 한국",
+    "로보락 출시",
+    "삼성닷컴 기획전",
+    "삼성닷컴 기획전 가전",
+    "삼성전자 AI 구독",
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 매장 오픈",
+    "삼성전자 가전 신제품",
+    "삼성전자 가전 실적",
+    "삼성전자 가전 전략 발표",
+    "삼성전자 가전 조직 개편 생활가전",
+    "삼성전자 가전 행사 할인",
+    "삼성전자 가전 혜택 포인트",
+    "삼성전자 비스포크 AI 세탁건조기 신제품",
+    "삼성전자 비스포크 AI 신제품",
+    "삼성전자 비스포크 AI 실적",
+    "에코백스 팝업",
+    "코웨이 비렉스",
+    "코웨이 신제품",
+    "코웨이 실적",
+    "코웨이 인증 규제",
+    "코웨이 출시",
+    "코웨이 팝업",
+    "코웨이 프로모션"
+   ],
+   "also": [
+    {
+     "url": "https://view.asiae.co.kr/article/2026111509480488877",
+     "host": "view.asiae.co.kr",
+     "published": "2026-11-15T09:48+09:00"
+    },
+    {
+     "url": "https://www.mt.co.kr/industry/2026/11/15/2026111509283762466",
+     "host": "www.mt.co.kr",
+     "published": "2026-11-15T09:54+09:00"
+    },
+    {
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611150950029350081",
+     "host": "www.dnews.co.kr",
+     "published": "2026-11-15T10:00+09:00"
+    },
+    {
+     "url": "https://www.sentv.co.kr/article/view/sentv202611150013",
+     "host": "www.sentv.co.kr",
+     "published": "2026-11-15T10:38+09:00"
+    },
+    {
+     "url": "https://www.etoday.co.kr/news/view/2648257",
+     "host": "www.etoday.co.kr",
+     "published": "2026-11-15T10:44+09:00"
+    },
+    {
+     "url": "https://www.newsinside.kr/news/articleView.html?idxno=5048557",
+     "host": "www.newsinside.kr",
+     "published": "2026-11-15T11:58+09:00"
+    },
+    {
+     "url": "https://www.dailian.co.kr/news/view/1715146/?sc=Naver",
+     "host": "www.dailian.co.kr",
+     "published": "2026-11-15T12:34+09:00"
+    },
+    {
+     "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=74666",
+     "host": "www.babytimes.co.kr",
+     "published": "2026-11-15T20:46+09:00"
+    },
+    {
+     "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=362537",
+     "host": "www.biztribune.co.kr",
+     "published": "2026-11-15T20:54+09:00"
+    },
+    {
+     "url": "http://www.finomy.com/news/articleView.html?idxno=266744",
+     "host": "www.finomy.com",
+     "published": "2026-11-16T13:32+09:00"
+    }
+   ],
+   "cues": [],
+   "q_title": [
+    "S1",
+    "S2",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "tier": "B",
+   "similar": []
+  }
+ ],
+ "stats_triage": {
+  "A": 1,
+  "B": 14,
+  "C": 1,
+  "similar": 0
+ },
+ "stats_excerpt": {
+  "대상": 1,
+  "ok": 1,
+  "실패": 0
+ }
+}
