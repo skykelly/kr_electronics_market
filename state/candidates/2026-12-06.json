@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-06",
+ "collected_at": "2026-12-06T09:58+09:00",
+ "lookback_days": 14,
+ "count": 8,
+ "stats": {
+  "S1": {
+   "queries": 13,
+   "api_items": 2300,
+   "in_window": 1196,
+   "kept": 2,
+   "errors": 0
+  },
+  "S2": {
+   "queries": 14,
+   "api_items": 1400,
+   "in_window": 29,
+   "kept": 0,
+   "errors": 0
+  },
+  "S3": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 72,
+   "kept": 0,
+   "errors": 0
+  },
+  "S4": {
+   "queries": 10,
+   "api_items": 941,
+   "in_window": 38,
+   "kept": 0,
+   "errors": 0
+  },
+  "S5": {
+   "queries": 11,
+   "api_items": 1022,
+   "in_window": 19,
+   "kept": 0,
+   "errors": 0
+  },
+  "S6": {
+   "queries": 11,
+   "api_items": 1000,
+   "in_window": 119,
+   "kept": 0,
+   "errors": 0
+  },
+  "S7": {
+   "queries": 11,
+   "api_items": 1181,
+   "in_window": 238,
+   "kept": 3,
+   "errors": 0
+  },
+  "C1": {
+   "queries": 12,
+   "api_items": 1186,
+   "in_window": 78,
+   "kept": 0,
+   "errors": 0
+  },
+  "C2": {
+   "queries": 12,
+   "api_items": 1049,
+   "in_window": 13,
+   "kept": 0,
+   "errors": 0
+  },
+  "C3": {
+   "queries": 12,
+   "api_items": 1075,
+   "in_window": 16,
+   "kept": 0,
+   "errors": 0
+  },
+  "C4": {
+   "queries": 12,
+   "api_items": 1139,
+   "in_window": 38,
+   "kept": 0,
+   "errors": 0
+  },
+  "C5": {
+   "queries": 12,
+   "api_items": 1057,
+   "in_window": 23,
+   "kept": 0,
+   "errors": 0
+  },
+  "C6": {
+   "queries": 40,
+   "api_items": 2001,
+   "in_window": 17,
+   "kept": 0,
+   "errors": 0
+  },
+  "O1": {
+   "queries": 13,
+   "api_items": 1600,
+   "in_window": 618,
+   "kept": 2,
+   "errors": 0
+  },
+  "O2": {
+   "queries": 22,
+   "api_items": 1965,
+   "in_window": 117,
+   "kept": 0,
+   "errors": 0
+  },
+  "O3": {
+   "queries": 22,
+   "api_items": 1876,
+   "in_window": 383,
+   "kept": 0,
+   "errors": 0
+  },
+  "O4": {
+   "queries": 12,
+   "api_items": 998,
+   "in_window": 13,
+   "kept": 0,
+   "errors": 0
+  },
+  "X1": {
+   "queries": 5,
+   "api_items": 600,
+   "in_window": 199,
+   "kept": 0,
+   "errors": 0
+  },
+  "X2": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 33,
+   "kept": 0,
+   "errors": 0
+  },
+  "X3": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 112,
+   "kept": 1,
+   "errors": 0
+  },
+  "X4": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 43,
+   "kept": 0,
+   "errors": 0
+  }
+ },
+ "items": [
+  {
+   "url": "https://www.newsis.com/view/NISX20261204_0003896132",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014365675?sid=101",
+   "title": "하루최대 1.5㎏ …코웨이 \"음처기 새로 나왔어요\"",
+   "desc": "6일 코웨이에 따르면 음식물 쓰레기를 하루 최대 약 1.5㎏(2ℓ 음식물 쓰레기 봉투 약 1개 분량)까지 넣을 수 있는 '제로 음식물처리기 미생물형 맥스·맥스 프로' 2종을 출시했다. 한꺼번에 여러 끼를 준비하거나 식사...",
+   "published": "2026-12-06T08:01+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 신제품",
+    "코웨이 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "O1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "http://www.metroseoul.co.kr/article/20261206500034",
+   "naver_url": "http://www.metroseoul.co.kr/article/20261206500034",
+   "title": "코웨이, 미생물형 음식물처리기 신제품 2종 선봬",
+   "desc": "하루 최대 1.5kg까지 가능…배양과 분해 동시 수행 코웨이가 차별화한 기술로 미생물형 음식물처리기의 기준을 한 단계 높인 '제로 음식물처리기 미생물형 맥스·맥스 프로' 2종(사진)을 출시했다. 6일 코웨이에 따르면...",
+   "published": "2026-12-06T07:58+09:00",
+   "host": "www.metroseoul.co.kr",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 신제품",
+    "코웨이 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "O1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.seoul.co.kr/news/international/2026/12/06/20261206500003?wlog_tag3=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/081/0003706266?sid=104",
+   "title": "‘아편전쟁의 복수일까’ 영국 덮쳐오는 ‘차이나쇼크’ [안보 리포트]",
+   "desc": "심지어 이는 가전 등 전자제품은 제외한 분석이다. 일반 전자제품은 오래전부터 한국·일본·중국 등... 중국산 자동차 수입은 최근 4개 분기 달러 기준 약 70% 증가했다. 중국 자동차의 영국 시장 점유율은 20%를 넘었다....",
+   "published": "2026-12-06T06:41+09:00",
+   "host": "www.seoul.co.kr",
+   "questions": [
+    "X3"
+   ],
+   "queries": [
+    "중국 가전 한국 점유율"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sidae.com/article/2026120311520962339",
+   "naver_url": "https://n.news.naver.com/mnews/article/417/0001166855?sid=101",
+   "title": "삼성·LG, 중국 로봇 통제에 기술 자립 잰걸음",
+   "desc": "로봇 사업 경쟁력을 높이기 위해 중국 기업에 투자해 온 삼성전자와 LG전자도 전략을 재점검해야 하는... 내년 1월 'CES 2027'에서 휴머노이드 로봇을 공개하고 하반기부터 가전·스마트폰 생산현장에 시범 투입할 계획이다....",
+   "published": "2026-12-06T06:00+09:00",
+   "host": "www.sidae.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261204_0003895772",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014365551?sid=101",
+   "title": "삼전·닉스가 흔들리는 진짜 이유…AI 거품 정말 터진 걸까",
+   "desc": "지난 3일 구독자 273만명을 보유한 유튜브 채널 '김작가 TV'에 출연한 강정수 박사는 \"1기 투자 시장이 끝났고... 삼성전자가 AI 때문에 신입 사원을 적게 뽑았다는 주장은 아직 근거가 부족하다는 것이다. 이어 강 박사는...",
+   "published": "2026-12-06T00:00+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261202_0003892087",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014365567?sid=101",
+   "title": "“삼전닉스 지금 들어가도 될까”…AI 거품론 속 전문가가 내놓은 해법",
+   "desc": "삼성전자와 SK하이닉스, 이른바 '삼전닉스'의 향후 주가 흐름에도 관심이 쏠리고 있다. 전문가는 AI 산업의 장기 성장 가능성은 높게 보면서도 투자 사이클이 둔화할 가능성에는 대비해야 한다고 분석했다. 최근 구독자...",
+   "published": "2026-12-06T00:00+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://magazine.hankyung.com/business/article/202612037329b",
+   "naver_url": "https://n.news.naver.com/mnews/article/050/0000114189?sid=101",
+   "title": "무려 30조 투입...GS의 'AI 승부수'",
+   "desc": "정부가 6월 발표한 ‘3대 메가프로젝트’에 포함된 GW급 AI 데이터센터 가운데 첫 착공이다. GS가 추진하는... 공개 삼성전자가 오는 2027년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES...",
+   "published": "2026-12-05T18:32+09:00",
+   "host": "magazine.hankyung.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 전략 발표"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.etnews.com/20261205000042",
+   "naver_url": "https://n.news.naver.com/mnews/article/030/0003493523?sid=101",
+   "title": "아침에 3% 오르던 코스피, 오후엔 5% 폭락…어떤 기사 쏟아졌길래 맥 못...",
+   "desc": "기업들이 AI 모델을 도입하더라도 이를 지속적인 구독료와 서비스 매출 증가로 연결하는 데는 별도의... 삼성전자는 6.07% 하락한 18만8,800원, SK하이닉스는 6.28% 내린 125만3,000원에 마감했다. 코스닥지수도 5.92% 떨어진...",
+   "published": "2026-12-05T11:41+09:00",
+   "host": "www.etnews.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  }
+ ],
+ "stats_triage": {
+  "A": 0,
+  "B": 8,
+  "C": 0,
+  "similar": 0
+ },
+ "stats_excerpt": {
+  "대상": 0,
+  "ok": 0,
+  "실패": 0
+ }
+}
