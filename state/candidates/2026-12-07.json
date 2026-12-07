@@ -1,0 +1,861 @@
+{
+ "date": "2026-12-07",
+ "collected_at": "2026-12-07T10:12+09:00",
+ "lookback_days": 14,
+ "count": 28,
+ "stats": {
+  "S1": {
+   "queries": 13,
+   "api_items": 2300,
+   "in_window": 1199,
+   "kept": 8,
+   "errors": 0
+  },
+  "S2": {
+   "queries": 14,
+   "api_items": 1400,
+   "in_window": 29,
+   "kept": 0,
+   "errors": 0
+  },
+  "S3": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 73,
+   "kept": 0,
+   "errors": 0
+  },
+  "S4": {
+   "queries": 10,
+   "api_items": 941,
+   "in_window": 38,
+   "kept": 0,
+   "errors": 0
+  },
+  "S5": {
+   "queries": 11,
+   "api_items": 1022,
+   "in_window": 17,
+   "kept": 0,
+   "errors": 0
+  },
+  "S6": {
+   "queries": 11,
+   "api_items": 1000,
+   "in_window": 117,
+   "kept": 0,
+   "errors": 0
+  },
+  "S7": {
+   "queries": 11,
+   "api_items": 1181,
+   "in_window": 234,
+   "kept": 2,
+   "errors": 0
+  },
+  "C1": {
+   "queries": 12,
+   "api_items": 1186,
+   "in_window": 74,
+   "kept": 0,
+   "errors": 0
+  },
+  "C2": {
+   "queries": 12,
+   "api_items": 1049,
+   "in_window": 11,
+   "kept": 0,
+   "errors": 0
+  },
+  "C3": {
+   "queries": 12,
+   "api_items": 1075,
+   "in_window": 14,
+   "kept": 0,
+   "errors": 0
+  },
+  "C4": {
+   "queries": 12,
+   "api_items": 1139,
+   "in_window": 39,
+   "kept": 1,
+   "errors": 0
+  },
+  "C5": {
+   "queries": 12,
+   "api_items": 1057,
+   "in_window": 23,
+   "kept": 0,
+   "errors": 0
+  },
+  "C6": {
+   "queries": 40,
+   "api_items": 2001,
+   "in_window": 16,
+   "kept": 0,
+   "errors": 0
+  },
+  "O1": {
+   "queries": 13,
+   "api_items": 1600,
+   "in_window": 613,
+   "kept": 5,
+   "errors": 0
+  },
+  "O2": {
+   "queries": 22,
+   "api_items": 1965,
+   "in_window": 124,
+   "kept": 0,
+   "errors": 0
+  },
+  "O3": {
+   "queries": 22,
+   "api_items": 1977,
+   "in_window": 447,
+   "kept": 6,
+   "errors": 0
+  },
+  "O4": {
+   "queries": 12,
+   "api_items": 998,
+   "in_window": 11,
+   "kept": 0,
+   "errors": 0
+  },
+  "X1": {
+   "queries": 5,
+   "api_items": 600,
+   "in_window": 195,
+   "kept": 2,
+   "errors": 0
+  },
+  "X2": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 32,
+   "kept": 1,
+   "errors": 0
+  },
+  "X3": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 113,
+   "kept": 3,
+   "errors": 0
+  },
+  "X4": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 43,
+   "kept": 0,
+   "errors": 0
+  }
+ },
+ "items": [
+  {
+   "url": "https://www.mk.co.kr/article/12227512",
+   "naver_url": "https://n.news.naver.com/mnews/article/009/0005774148?sid=105",
+   "title": "“TV야, 오늘 뭐 볼까?”…삼성·LG, CES서 ‘AI TV’ 맞대결",
+   "desc": "노태문 삼성전자 대표이사 사장을 비롯한 주요 경영진이 무대에 올라 AI 기반 신제품과 미래 사업 전략을 공개한다. 삼성전자가 내세운 키워드 역시 ‘동반자’다. TV와 냉장고, 세탁기 등 생활가전은 물론...",
+   "published": "2026-12-07T10:08+09:00",
+   "host": "www.mk.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 신제품"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6378025",
+   "naver_url": "https://n.news.naver.com/mnews/article/421/0009330008?sid=101",
+   "title": "정수기부터 침대까지…코웨이, '2026 연말 감사제' 진행",
+   "desc": "코웨이 관계자는 \"한 해 동안 보내준 고객 성원에 보답하기 위해 연말 혜택을 마련했다\"며 \"다양한 제품을 보다 부담을 낮춘 조건으로 경험할 수 있도록 프로모션을 구성했다\"고 말했다.",
+   "published": "2026-12-07T10:07+09:00",
+   "host": "www.news1.kr",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 비렉스",
+    "코웨이 프로모션"
+   ],
+   "also": [],
+   "cues": [
+    "진행"
+   ],
+   "q_title": [
+    "O1"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "정수기부터 침대까지…코웨이, '2026 연말 감사제' 진행 - 뉴스1",
+    "코웨이, 29일까지 '2026 연말 감사제' 진행일부 제품, 최대 24개월 월 1만원대 혜택타사 정수기 고객, 냉온정수기 신규 렌털 시 10% 할인",
+    "코웨이, 연말 감사제…\"올해 사랑 받은 베스트 제품, 반값 할인\"\"아이콘 정수기, 6개월 동안 반값\"…코웨이, '연말감사제' 눈길"
+   ],
+   "og_date": "2026-12-07T10:07:26+09:00"
+  },
+  {
+   "url": "https://economist.co.kr/article/view/ecn202612070004",
+   "naver_url": "https://n.news.naver.com/mnews/article/243/0000106805?sid=105",
+   "title": "SK매직, ‘연말감사 페스타’ 진행…구독 고객 전원 사은 혜택",
+   "desc": "금액을 SK매직몰 포인트로 지급한다. 신제품 ‘풀스텐 베이직 비데’ 출시 기념 행사도 연다. 세정 등 핵심 기능에 집중하고 노즐에 풀스테인리스 소재를 적용한 이 제품의 사용 후기를 남긴 고객 중 추첨을 거쳐...",
+   "published": "2026-12-07T10:03+09:00",
+   "host": "economist.co.kr",
+   "questions": [
+    "O3"
+   ],
+   "queries": [
+    "SK매직 신제품",
+    "SK매직 출시",
+    "SK매직 프로모션",
+    "SK인텔릭스 신제품",
+    "SK인텔릭스 출시",
+    "SK인텔릭스 프로모션"
+   ],
+   "also": [],
+   "cues": [
+    "진행",
+    "구독"
+   ],
+   "q_title": [
+    "O3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "이코노미스트 - SK매직, ‘연말감사 페스타’ 진행…구독 고객 전원 사은 혜택",
+    "SK매직, ‘연말감사 페스타’ 진행…구독 고객 전원 사은 혜택",
+    "[이코노미스트 정길준 기자] SK매직이 연말을 맞아 제품 구독 고객 전원에게 경품을 증정하고 온라인 직접 구독 시 3개월분 포인트를 제공하는 프로모션을 연다.",
+    "SK인텔릭스의 헬스 플랫폼 브랜드 SK매직은 오는 29일까지 ‘연말감사 페스타’를 진행한다고 7일 밝혔다.",
+    "12월 한 달간 다이렉트 구독 고객에게는 기존 1개월분에 2개월분을 더해 총 3개월분 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다.",
+    "LG전자, CES 2027 앞서 단독 행사 ‘더 프리뷰’ 개최…2027년형 AI TV·오디오 공개"
+   ],
+   "og_date": "2026-12-07T10:02:53+09:00"
+  },
+  {
+   "url": "https://biz.chosun.com/industry/business-venture/2026/12/07/F4XL3UAENVDHLAYKJJFDLBDIIU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "naver_url": "https://n.news.naver.com/mnews/article/366/0001209828?sid=101",
+   "title": "SK매직, 29일까지 연말 행사…구독 고객에 워커힐 숙박권 추첨",
+   "desc": "SK매직몰에서 ‘산타선물’ 이미지를 누르고 응모권을 작성하면 추첨을 통해 계약 기간 전체 구독료에 해당하는 금액을 SK매직몰 포인트로 받을 수 있다. 신제품 ‘풀스텐 베이직 비데’ 출시 기념 행사도 마련했다....",
+   "published": "2026-12-07T09:51+09:00",
+   "host": "biz.chosun.com",
+   "questions": [
+    "O3"
+   ],
+   "queries": [
+    "SK매직 신제품",
+    "SK매직 출시",
+    "SK인텔릭스 신제품",
+    "SK인텔릭스 출시"
+   ],
+   "also": [],
+   "cues": [
+    "구독"
+   ],
+   "q_title": [
+    "O3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "SK매직, 29일까지 연말 행사…구독 고객에 워커힐 숙박권 추첨 - 조선비즈",
+    "SK인텔릭스의 헬스 플랫폼 브랜드 SK매직은 구독 고객을 대상으로 '연말감사 페스타'를 진행한다고 7일 밝혔다.",
+    "응모자 중 1명에게는 '워커힐 클라우드 매트리스'를, 2명에게는 워커힐 호텔 숙박권을, 3명에게는 워커힐 호텔 레스토랑 '더뷔페' 이용권을 추가로 제공한다.",
+    "12월 한 달간 상담 없이 온라인에서 직접 제품을 구독하는 '다이렉트 구독' 고객에게는 구독료 3개월분에 해당하는 SK매직몰 포인트를 지급한다",
+    "기존 1개월분에 2개월분을 더한 금액이다.",
+    "SK매직몰에서 '산타선물' 이미지를 누르고 응모권을 작성하면 추첨을 통해 계약 기간 전체 구독료에 해당하는 금액을 SK매직몰 포인트로 받을 수 있다."
+   ],
+   "og_date": "2026-12-07T00:47:47.279Z"
+  },
+  {
+   "url": "https://www.dailian.co.kr/news/view/1723860/?sc=Naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/119/0003163227?sid=101",
+   "title": "코웨이, '2026 연말 감사제' 진행…최대 24개월 렌탈료 월 1만원",
+   "desc": "코웨이를 처음 이용하는 고객에게는 할인 기간을 3개월 추가 적용한다. 올해 인기 제품을 대상으로 진행하는 '베스트 제품 특집'에서는 아이콘 정수기 3와 룰루 더매너 비데 플러스를 월 1만원, 비렉스 모디 매트리스를...",
+   "published": "2026-12-07T09:35+09:00",
+   "host": "www.dailian.co.kr",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 비렉스"
+   ],
+   "also": [],
+   "cues": [
+    "진행"
+   ],
+   "q_title": [
+    "O1"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "코웨이, '2026 연말 감사제' 진행…최대 24개월 렌탈료 월 1만원",
+    "코웨이가 29일까지 코웨이닷컴에서 ‘2026 연말 감사제’를 진행한다.ⓒ코웨이",
+    "코웨이는 오는 29일까지 공식 자사몰 코웨이닷컴에서 최대 24개월간 월 1만원의 렌탈료로 주요 제품을 이용할 수 있는 '2026 연말 감사제'를 진행한다고 7일 밝혔다.",
+    "코웨이를 처음 이용하는 고객에게는 할인 기간을 3개월 추가 적용한다.",
+    "타사 정수기 사용 고객이 코웨이 냉온정수기를 신규 렌탈하면 렌탈료 10% 할인에 더해 1년간 최대 24만원을 추가로 할인받을 수 있다",
+    "타사 공기청정기·비데 사용 고객이 코웨이 공기청정기·비데 일부 모델을 신규 렌탈할 경우에도 렌탈료 10%를 할인한다."
+   ],
+   "og_date": "2026-12-07T09:34:00+09:00"
+  },
+  {
+   "url": "https://www.dailian.co.kr/news/view/1723855/?sc=Naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/119/0003163224?sid=101",
+   "title": "SK매직, '연말감사 페스타' 진행…매트리스·호텔 숙박권 등 경품 증정",
+   "desc": "정수기, 공기청정기, 비데, 매트리스 등 SK매직 전 제품이 대상이며 추첨을 통해 당첨자에게 계약기간 전체 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다. 신제품 '풀스텐 베이직 비데' 출시 기념 이벤트도...",
+   "published": "2026-12-07T09:33+09:00",
+   "host": "www.dailian.co.kr",
+   "questions": [
+    "O3"
+   ],
+   "queries": [
+    "SK매직 신제품",
+    "SK매직 출시",
+    "SK인텔릭스 신제품",
+    "SK인텔릭스 출시"
+   ],
+   "also": [],
+   "cues": [
+    "진행"
+   ],
+   "q_title": [
+    "O3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "SK매직이 오는 29일까지 ‘연말감사 페스타’를 열고 워커힐 매트리스 등을 증정하는 100% 당첨 경품 이벤트를 진행한다",
+    "보다 자세한 내용은 공식 온라인몰 'SK매직몰'에서 확인할 수 있다.ⓒSK인텔릭스",
+    "SK인텔릭스의 헬스 플랫폼 브랜드 SK매직이 연말을 맞아 구독 고객을 대상으로 경품 증정과 구독료 지원 등 다양한 혜택을 제공하는 '연말감사 페스타'를 진행한다.",
+    "SK매직은 오는 29일까지 정수기, 공기청정기, 비데, 매트리스 등 제품 구독 고객을 대상으로 100% 당첨 경품 이벤트를 진행한다고 7일 밝혔다.",
+    "12월 한 달간 다이렉트 구독 고객에게 기존 1개월분에 2개월분을 추가해 총 3개월분의 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다.",
+    "LGU+, AI 개발·배포 시간 60% 단축…서비스 출시 속도 높였다"
+   ],
+   "og_date": "2026-12-07T09:32:00+09:00"
+  },
+  {
+   "url": "https://view.asiae.co.kr/article/2026120709322053522",
+   "naver_url": "https://n.news.naver.com/mnews/article/277/0005852728?sid=101",
+   "title": "코웨이, '2026 연말 감사제' 29일까지 진행",
+   "desc": "코웨이는 오는 29일까지 공식 온라인몰 코웨이닷컴에서 '2026 연말 감사제'를 진행한다고 7일 밝혔다. 이번 행사는 정수기와 공기청정기, 비데, 비렉스 안마의자와 침대 등을 대상으로 진행된다. 제품별 렌탈료 할인과...",
+   "published": "2026-12-07T09:32+09:00",
+   "host": "view.asiae.co.kr",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 비렉스"
+   ],
+   "also": [],
+   "cues": [
+    "진행"
+   ],
+   "q_title": [
+    "O1"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "코웨이, '2026 연말 감사제' 29일까지 진행",
+    "코웨이는 오는 29일까지 공식 온라인몰 코웨이닷컴에서 '2026 연말 감사제'를 진행한다고 7일 밝혔다.",
+    "코웨이를 처음 이용하는 고객에게는 할인 기간을 3개월 추가 제공한다.",
+    "라이브커머스 채널 '코웨이Live(라이브)'에서는 8일과 15일, 22일 세 차례 연말 특집 방송을 진행한다",
+    "코웨이 관계자는 \"올 한 해 코웨이를 이용해 준 고객들에게 감사의 마음을 전하기 위해 연말 혜택을 마련했다\"며 \"이번 감사제를 통해 다양한 제품을 할인된 조건으로 이용할 수 있기를 바란다\"고 했다.",
+    "관중 몰린 야구장서도 잘 터진다LG U+, 5G 네트워크 슬라이싱 실증"
+   ],
+   "og_date": "2026-12-07T09:32:20+0900"
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2657533",
+   "naver_url": "https://www.etoday.co.kr/news/view/2657533",
+   "title": "SK매직, 29일까지 연말감사 페스타…구독 고객 경품 행사",
+   "desc": "추첨을 통해 당첨자에게 계약기간 전체 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다. 신제품 ‘풀스텐 베이직 비데’ 출시 기념 이벤트도 진행한다. 해당 제품은 세정 등 핵심 기능을 중심으로 구성했으며...",
+   "published": "2026-12-07T09:26+09:00",
+   "host": "www.etoday.co.kr",
+   "questions": [
+    "O3"
+   ],
+   "queries": [
+    "SK매직 신제품",
+    "SK매직 출시",
+    "SK인텔릭스 신제품",
+    "SK인텔릭스 출시"
+   ],
+   "also": [],
+   "cues": [
+    "구독"
+   ],
+   "q_title": [
+    "O3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "SK매직, 29일까지 연말감사 페스타…구독 고객 경품 행사 - 이투데이",
+    "이투데이 산업 중기/벤처 SK매직, 29일까지 연말감사 페스타…구독 고객 경품 행사",
+    "SK인텔릭스의 헬스 플랫폼 브랜드 SK매직이 연말을 맞아 구독 고객을 대상으로 경품과 포인트 혜택을 제공하는 ‘연말감사 페스타’를 29일까지 진행한다고 7일 밝혔다.",
+    "이달 다이렉트 구독 고객에게는 기존 1개월분에 2개월분을 추가해 총 3개월분의 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다.",
+    "SK인텔릭스, ‘올해의 상생기업 대상’ 중기부 장관 표창 SK인텔릭스 ‘나무엑스’, AI 국제표준 우수사례 선정 SK인텔릭스, 숭실대 학생 70여명에 AI 로봇 생산 현장 공개 지역화폐에 스테이블코인 접목…가맹점 정산 빨라질까",
+    "#SK인텔릭스 #SK매직 #정수기 #공기청정기 #비데"
+   ],
+   "og_date": "2026-12-07T09:25:00+09:00"
+  },
+  {
+   "url": "https://view.asiae.co.kr/article/2026120709165905057",
+   "naver_url": "https://n.news.naver.com/mnews/article/277/0005852704?sid=101",
+   "title": "SK매직, '연말감사 페스타' 29일까지 진행",
+   "desc": "추첨을 통해 당첨자에게 계약기간 전체 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다. 신제품 '풀스텐 베이직 비데' 출시 기념 이벤트도 진행한다. 제품 사용 후기를 작성한 고객 가운데 10명을 추첨해...",
+   "published": "2026-12-07T09:16+09:00",
+   "host": "view.asiae.co.kr",
+   "questions": [
+    "O3"
+   ],
+   "queries": [
+    "SK매직 신제품",
+    "SK매직 출시"
+   ],
+   "also": [],
+   "cues": [
+    "진행"
+   ],
+   "q_title": [
+    "O3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "SK매직, '연말감사 페스타' 29일까지 진행",
+    "SK매직은 오는 29일까지 '연말감사 페스타'를 진행한다고 7일 밝혔다.",
+    "이번 행사는 SK매직 제품 구독 고객을 대상으로 진행된다",
+    "이달 다이렉트 구독을 신청한 고객에게는 기존 1개월분에 2개월분을 추가해 총 3개월분의 구독료에 해당하는 SK매직몰 포인트를 지급한다.",
+    "SK매직몰에서 '산타선물' 이미지를 클릭하고 응모권을 작성하면 참여할 수 있다",
+    "추첨을 통해 당첨자에게 계약기간 전체 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다."
+   ],
+   "og_date": "2026-12-07T09:16:59+0900"
+  },
+  {
+   "url": "https://www.ajunews.com/view/20261207090650397",
+   "naver_url": "https://www.ajunews.com/view/20261207090650397",
+   "title": "SK매직, 연말 구독 고객 잡는다…매트리스·호텔 숙박권 증정",
+   "desc": "당첨자에게는 계약기간 전체 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다. 신제품 '풀스텐 베이직 비데' 출시 기념 행사도 진행한다. 세정 등 핵심 기능에 집중한 실속형 제품으로 노즐에 부식과 변색에...",
+   "published": "2026-12-07T09:10+09:00",
+   "host": "www.ajunews.com",
+   "questions": [
+    "O3"
+   ],
+   "queries": [
+    "SK매직 신제품",
+    "SK매직 출시",
+    "SK인텔릭스 신제품",
+    "SK인텔릭스 출시"
+   ],
+   "also": [],
+   "cues": [
+    "구독"
+   ],
+   "q_title": [
+    "O3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "SK매직, 연말 구독 고객 잡는다…매트리스·호텔 숙박권 증정 | 아주경제",
+    "SK인텔릭스의 헬스 플랫폼 브랜드 SK매직이 연말을 맞아 구독 고객을 대상으로 경품 증정과 포인트 지급 등 다양한 혜택을 제공한다.",
+    "SK매직은 오는 29일까지 '연말감사 페스타'를 진행한다고 7일 밝혔다",
+    "12월 한 달간 다이렉트 구독 고객에게 기존 1개월분에 2개월분을 더해 총 3개월분의 구독료에 해당하는 금액을 SK매직몰 포인트로 지급한다.",
+    "관련기사필수 기능 꽉 채운 실속형…SK매직, '풀스텐 베이직 비데' 선보여",
+    "갤럭시 경험은 나누고 고객 혜택은 더하는 삼성전자 '갤럭시 연말 페스타' 내년 수출 1조4000억 달러 전망…반도체·선박이 성장 견인 기자의 다른기사"
+   ],
+   "og_date": "2026-12-07T09:08:54+09:00"
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2657480",
+   "naver_url": "https://www.etoday.co.kr/news/view/2657480",
+   "title": "삼일PwC \"CES 2027, AI 이코노미 시대 서막…실행 역량이 경쟁력\"",
+   "desc": "(IT)·가전 전시회 ‘CES 2027’을 앞두고, 주목해야 할 기술 트렌드와 산업 변화를 분석한 ‘CES 2027 아웃룩... 비참관자도 온라인에서 확인할 수 있다. 보고서는 CES의 무게 중심이 ‘AI 기술 시연’에서 ‘AI가...",
+   "published": "2026-12-07T08:54+09:00",
+   "host": "www.etoday.co.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.kbmaeil.com/article/20261207500055",
+   "naver_url": "https://www.kbmaeil.com/article/20261207500055",
+   "title": "5% 급락했던 코스피, 반도체주 반등할까",
+   "desc": "지난주 말 뉴욕증시에서도 반도체주가 큰 폭으로 떨어진 가운데 삼성전자와 SK하이닉스의 낙폭이... 연율 환산 매출은 구독 매출과 최근 서비스 이용 실적을 바탕으로 1년치 규모를 추산한 지표다. 4일(현지시간)...",
+   "published": "2026-12-07T08:28+09:00",
+   "host": "www.kbmaeil.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://magazine.hankyung.com/business/article/202612036384b",
+   "naver_url": "https://n.news.naver.com/mnews/article/050/0000114213?sid=101",
+   "title": "중드 인기부터 한한령 완화까지…달라진 시장, 복잡해진 셈법 [김희경의...",
+   "desc": "온라인동영상서비스(OTT) 넷플릭스가 지난 8월 공개한 작품으로, 이후 넷플릭스 비영어 TV 부문 글로벌 2위를... ‘중드(중국 드라마)’의 한국 시장 공습이 거세지고 있다. 국내에선 해외 작품이라고 해도 미드(미국...",
+   "published": "2026-12-07T08:25+09:00",
+   "host": "magazine.hankyung.com",
+   "questions": [
+    "X3"
+   ],
+   "queries": [
+    "중국 TV 한국 시장"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://slownews.kr/170719",
+   "naver_url": "https://slownews.kr/170719",
+   "title": "‘명픽’ 한준호, 낙마 사유 아니지만 지지율 크게 흔들 수도: 슬로우레...",
+   "desc": "젠슨 황은 “아직 개척하지 못한 중국 시장이 1000억 달러 규모”라고 강조하기도 했다. 공화당의 트럼프... TV조선은 “강경화(미국 주재 한국 대사)를 교체하기로 가닥을 잡았다”고 보도했다. 후임은 김현종(전...",
+   "published": "2026-12-07T07:46+09:00",
+   "host": "slownews.kr",
+   "questions": [
+    "X3"
+   ],
+   "queries": [
+    "중국 TV 한국 시장"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6377563",
+   "naver_url": "https://n.news.naver.com/mnews/article/421/0009329583?sid=101",
+   "title": "\"당신의 수면 MBTI는?\"…침대·가전업계, '취향저격' 마케팅 경쟁",
+   "desc": "코웨이는 수면 유형 테스트를 보다 구체적인 제품 상담으로 연결하고 있다. 연말까지 전국 코웨이갤러리... 침대와 생활가전은 한 번 구매하면 수년간 사용하는 제품인 만큼 신제품 출시나 할인 행사만으로 소비자의...",
+   "published": "2026-12-07T06:25+09:00",
+   "host": "www.news1.kr",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 신제품",
+    "코웨이 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25485129",
+   "naver_url": "https://n.news.naver.com/mnews/article/025/0003570531?sid=101",
+   "title": "아들아 컴퓨터 곱게 써줘서 고맙다…바꿀 엄두 안나는 가격",
+   "desc": "전자 업계에 따르면 삼성전자는 올해 1월에 이어 7월에도 삼성전자서비스에 납품하는 수리용 자재비를... 7%) 등 다른 가구와 가전제품 가격이 줄줄이 오르는 것도 부담이다. 데이터처 관계자는 “최근 신차 출시...",
+   "published": "2026-12-07T05:00+09:00",
+   "host": "www.joongang.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25485128",
+   "naver_url": "https://n.news.naver.com/mnews/article/025/0003570533?sid=101",
+   "title": "[단독] 전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
+   "desc": "건다는 전략이다. 전구 한 알에 담긴 손기술 6일 중앙일보 취재를 종합하면 삼성전자는 내년 1월 6~9일(현지시간) 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 ‘CES 2027’에서 휴머노이드의 전구...",
+   "published": "2026-12-07T05:00+09:00",
+   "host": "www.joongang.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 전략 발표"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.wikitree.co.kr/articles/1180862",
+   "naver_url": "https://www.wikitree.co.kr/articles/1180862",
+   "title": "삼성·구글 안드로이드 XR 안경, 12월 10일 395달러부터…호환 스마트폰...",
+   "desc": "VR.org에 따르면 10월 1일에는 코리아헤럴드가 삼성 관계자의 말을 인용해 11월 출시를 보도했다. 10월... 아이폰은 iOS 26.6 이상이어야 한다.모토로라·원플러스·샤오미·오포·아너 등 주요 안드로이드 제조사...",
+   "published": "2026-12-07T00:08+09:00",
+   "host": "www.wikitree.co.kr",
+   "questions": [
+    "C4"
+   ],
+   "queries": [
+    "샤오미 코리아 매장 오픈",
+    "샤오미 코리아 실적",
+    "샤오미 코리아 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261202_0003892508",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014366382?sid=101",
+   "title": "삼전닉스 주가 충분히 빠졌다…AI·HBM 수요 업고 다시 오를까",
+   "desc": "김성은 인턴 기자 = 삼성전자와 SK하이닉스의 주가가 크게 떨어진 가운데, AI와 HBM 수요를 고려하면 반등 여력이 있다는 전문가의 분석이 나왔다. 최근 구독자 32만명을 보유한 유튜브 '딜사이트경제TV' 채널에 출연한...",
+   "published": "2026-12-07T00:00+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120406696",
+   "naver_url": "https://n.news.naver.com/mnews/article/015/0005362546?sid=101",
+   "title": "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]",
+   "desc": "한국·중국·베트남·러시아에서 진행 중인 공장 증설 효과는 내년 상반기부터 실적에 반영될 것이라는 전망이다. 2위 코웨이도 영업이익이 6402억원에서 9957억원(컨센서스)으로 매년 늘었고 4일 0.40% 올랐다. 조...",
+   "published": "2026-12-06T20:01+09:00",
+   "host": "www.hankyung.com",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120623751",
+   "naver_url": "https://n.news.naver.com/mnews/article/015/0005362525?sid=101",
+   "title": "\"韓은 아시아의 전략시장…AI·K컬처의 나라에 투자 늘릴 것\"",
+   "desc": "핵심 전략시장 중 하나”라며 “한국에서 투자와 파트너십을 확장하겠다”고 말했다. 림 CEO는 아시아에... SK하이닉스, 삼성전자 등 AI 혁명의 핵심인 반도체 기업들이 있습니다. 현대자동차, LG 등 산업재와 소비자 가전...",
+   "published": "2026-12-06T18:05+09:00",
+   "host": "www.hankyung.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sedaily.com/article/20123317?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/011/0004689911?sid=101",
+   "title": "‘함께 일하는 로봇’ 특허낸 삼성, AI 자율공장 속도",
+   "desc": "삼성전자(005930)가 국내외 생산시설을 인공지능(AI) 자율 공장으로 전환하는 목표를 발표한 이후 산업용... 삼성전자는 내년 1월 세계 최대 가전·정보기술 전시회 ‘CES 2027’에서 첫 자체 개발 휴머노이드를 공개하고...",
+   "published": "2026-12-06T17:56+09:00",
+   "host": "www.sedaily.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 전략 발표"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338679",
+   "naver_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338679",
+   "title": "[특징주] 에스피지(058610), 감속기 샘플 공급 경쟁력…양산·수주 관건",
+   "desc": "기존 가전·산업용 모터 사업을 기반으로 로봇용 정밀감속기 사업을 확대하고 있다. 동사는 연결 기준... 삼성전자는 RX사업추진실을 신설하고 자체 제조 현장의 자동화를 중심으로 로봇 사업 확대를 추진하고...",
+   "published": "2026-12-06T17:40+09:00",
+   "host": "www.incheonilbo.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.mk.co.kr/article/12227147",
+   "naver_url": "https://n.news.naver.com/mnews/article/009/0005773917?sid=101",
+   "title": "KOREA, 수출 1조달러 새 역사 열다",
+   "desc": "반도체 수출 1년새 193% 급증 美·獨·中 이어 '수출 4강' 우뚝 반도체 뺀 수출도 20%나 증가 車·가전 등 전통... 인구와 내수시장 규모가 상대적으로 작고 부존자원도 부족한 한국이 전쟁과 관세 등으로 글로벌 교역...",
+   "published": "2026-12-06T16:17+09:00",
+   "host": "www.mk.co.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 시장 규모 국내"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.etnews.com/20261204000063",
+   "naver_url": "https://n.news.naver.com/mnews/article/030/0003493737?sid=110",
+   "title": "[ET단상] 국내 전기차 정보 유출 막을 제도적 기반 시급하다",
+   "desc": "중국발 통신장비의 백도어 발견은 물론 로봇청소기 IP카메라가 해킹돼 가정이 생중계 공간으로 전락한 사례도 있다. 테슬라는 8개 카메라로 자율주행과 이동 정보를 종합해 시스템을 고도화하며 글로벌 정보를 가장 많이...",
+   "published": "2026-12-06T16:01+09:00",
+   "host": "www.etnews.com",
+   "questions": [
+    "X2"
+   ],
+   "queries": [
+    "개인정보위 로봇청소기"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25484981",
+   "naver_url": "https://n.news.naver.com/mnews/article/025/0003570392?sid=102",
+   "title": "성과급 갈등에 두 쪽 난 삼성전자 노조…반도체·완제품 대립에 내년 임...",
+   "desc": "삼성전자 노동조합이 반도체 특별경영성과급 지급 문제를 둘러싸고 반도체(DS) 부문과 완제품(DX) 부문으로... 인공지능(AI) 열풍에 따른 반도체 사업의 초호황과 TV·생활가전 등 완제품 사업의 부진으로 부문별 실적 격차가...",
+   "published": "2026-12-06T14:32+09:00",
+   "host": "www.joongang.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261206_0003897434",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014366075?sid=101",
+   "title": "삼성전자 노조, 반도체·완제품으로 쪼개져…임단협 앞두고 성과급 갈등...",
+   "desc": "삼성전자 노동조합이 반도체 특별경영성과급 지급 문제를 놓고 갈등을 빚으면서, 노조 지형이 반도체... 특히 인공지능(AI) 열풍에 반도체 사업의 초호황과 TV·생활가전 등 완제품 사업의 부진으로 부문별 실적 격차가...",
+   "published": "2026-12-06T13:38+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.mt.co.kr/industry/2026/12/07/2026120414244111727",
+   "naver_url": "https://n.news.naver.com/mnews/article/008/0005451119?sid=101",
+   "title": "AI 서버 식혀라...한중 가전기업, 액체냉각 'CDU' 격돌[이슈속으로]",
+   "desc": "AIDC(인공지능 데이터센터) 액체냉각 솔루션의 핵심 설비인 'CDU(냉각수분배장치)'를 두고 한국과 중국의... 열교환과 유체 제어 등 CDU의 핵심 기술은 냉장고와 에어컨을 개발하며 축적해 온 역량과 맞닿아 있다....",
+   "published": "2026-12-05T10:00+09:00",
+   "host": "www.mt.co.kr",
+   "questions": [
+    "X3"
+   ],
+   "queries": [
+    "중국 에어컨 한국 진출"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "X3"
+   ],
+   "tier": "B",
+   "similar": []
+  }
+ ],
+ "stats_triage": {
+  "A": 9,
+  "B": 19,
+  "C": 0,
+  "similar": 0
+ },
+ "stats_excerpt": {
+  "대상": 9,
+  "ok": 9,
+  "실패": 0
+ }
+}
