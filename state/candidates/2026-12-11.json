@@ -1,0 +1,1337 @@
+{
+ "date": "2026-12-11",
+ "collected_at": "2026-12-11T18:44+09:00",
+ "lookback_days": 14,
+ "count": 52,
+ "stats": {
+  "S1": {
+   "queries": 13,
+   "api_items": 2100,
+   "in_window": 1060,
+   "kept": 12,
+   "errors": 0
+  },
+  "S2": {
+   "queries": 14,
+   "api_items": 1400,
+   "in_window": 34,
+   "kept": 0,
+   "errors": 0
+  },
+  "S3": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 83,
+   "kept": 1,
+   "errors": 0
+  },
+  "S4": {
+   "queries": 10,
+   "api_items": 941,
+   "in_window": 46,
+   "kept": 0,
+   "errors": 0
+  },
+  "S5": {
+   "queries": 11,
+   "api_items": 1122,
+   "in_window": 24,
+   "kept": 1,
+   "errors": 0
+  },
+  "S6": {
+   "queries": 11,
+   "api_items": 1000,
+   "in_window": 126,
+   "kept": 0,
+   "errors": 0
+  },
+  "S7": {
+   "queries": 11,
+   "api_items": 1181,
+   "in_window": 164,
+   "kept": 8,
+   "errors": 0
+  },
+  "C1": {
+   "queries": 12,
+   "api_items": 1187,
+   "in_window": 51,
+   "kept": 1,
+   "errors": 0
+  },
+  "C2": {
+   "queries": 12,
+   "api_items": 1050,
+   "in_window": 59,
+   "kept": 0,
+   "errors": 0
+  },
+  "C3": {
+   "queries": 12,
+   "api_items": 1076,
+   "in_window": 11,
+   "kept": 0,
+   "errors": 0
+  },
+  "C4": {
+   "queries": 12,
+   "api_items": 1140,
+   "in_window": 108,
+   "kept": 3,
+   "errors": 0
+  },
+  "C5": {
+   "queries": 12,
+   "api_items": 1058,
+   "in_window": 24,
+   "kept": 1,
+   "errors": 0
+  },
+  "C6": {
+   "queries": 40,
+   "api_items": 2003,
+   "in_window": 5,
+   "kept": 0,
+   "errors": 0
+  },
+  "O1": {
+   "queries": 13,
+   "api_items": 1600,
+   "in_window": 589,
+   "kept": 6,
+   "errors": 0
+  },
+  "O2": {
+   "queries": 22,
+   "api_items": 1965,
+   "in_window": 75,
+   "kept": 0,
+   "errors": 0
+  },
+  "O3": {
+   "queries": 22,
+   "api_items": 2092,
+   "in_window": 522,
+   "kept": 0,
+   "errors": 0
+  },
+  "O4": {
+   "queries": 12,
+   "api_items": 998,
+   "in_window": 10,
+   "kept": 0,
+   "errors": 0
+  },
+  "X1": {
+   "queries": 5,
+   "api_items": 600,
+   "in_window": 174,
+   "kept": 13,
+   "errors": 0
+  },
+  "X2": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 54,
+   "kept": 1,
+   "errors": 0
+  },
+  "X3": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 100,
+   "kept": 2,
+   "errors": 0
+  },
+  "X4": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 66,
+   "kept": 3,
+   "errors": 0
+  }
+ },
+ "items": [
+  {
+   "url": "https://www.hankyung.com/article/2026121150921",
+   "naver_url": "https://n.news.naver.com/mnews/article/015/0005364847?sid=101",
+   "title": "개미들 비명 속 '20%' 뛰었다…뜻밖의 '주가 반전' 쓴 회사",
+   "desc": "한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. SK그룹... 같은 기간 삼성전자가 11% 떨어지는 등 대형주가 약세를 보인 것과 대조적이다. 증권가에선 주요...",
+   "published": "2026-12-11T17:56+09:00",
+   "host": "www.hankyung.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121151051",
+   "naver_url": "https://n.news.naver.com/mnews/article/015/0005364828?sid=101",
+   "title": "3조 넘게 던진 외국인…5천피 또 위태",
+   "desc": "한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다.... 삼성전자가 5.89% 하락한 17만5900원에 마감했고, SK하이닉스는 8.12% 내린 116만5000원에 거래를 마쳤다. 이날 증시...",
+   "published": "2026-12-11T17:42+09:00",
+   "host": "www.hankyung.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.kukinews.com/article/view/kuk202612110056?mtm_campaign=naver",
+   "naver_url": "https://www.kukinews.com/article/view/kuk202612110056?mtm_campaign=naver",
+   "title": "CCM 기업 118곳 신규·갱신 지정…성북구도시관리공단 등 대통령 표창",
+   "desc": "공정위원장 표창인 우수상은 깨끗한나라, 공영홈쇼핑, 산림조합라이프, 코웨이가 받았다. 깨끗한나라는 개당 100원 생리대를 출시하고 공공생리대 지원사업에 참여하는 등 위생용품 접근성을 높인 점을, 공영홈쇼핑은...",
+   "published": "2026-12-11T15:16+09:00",
+   "host": "www.kukinews.com",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "http://www.inews24.com/view/2036295",
+   "naver_url": "https://n.news.naver.com/mnews/article/031/0001083310?sid=105",
+   "title": "이종민 에이직랜드 대표 \"내년 매출 50% 성장 목표\"…SSD 칩 양산 승부 ...",
+   "desc": "한국 시장을 담당하는 에이직랜드는 올해 매출의 약 80%를 국내에서, 나머지 20%를 해외에서 올렸다. 이... \"韓, 메모리 강점 살려 팹리스 키워야\" 중국 디자인하우스의 추격 가능성을 묻는 질문에 이 대표는 \"규모...",
+   "published": "2026-12-11T15:10+09:00",
+   "host": "www.inews24.com",
+   "questions": [
+    "X3"
+   ],
+   "queries": [
+    "중국 TV 한국 시장"
+   ],
+   "also": [],
+   "cues": [
+    "매출"
+   ],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10966924?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/016/0002735896?sid=101",
+   "title": "삼성TV가 이렇게 싸다니, 점유율 1위에도 못 웃는 이유…“프리미엄만이...",
+   "desc": "삼성전자의 TV·가전을 포함하는 VD·DA 부문은 올해 1~3분기 합산 100억원 영업손실을 기록했다. 특히... 지난 4월에는 50만원대 미니LED TV를 출시하며 보급형 TV의 선택지를 넓히는 전략도 세웠다. 이에 심 연구위원은...",
+   "published": "2026-12-11T14:54+09:00",
+   "host": "biz.heraldcorp.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적",
+    "삼성전자 가전 전략 발표",
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [
+    "점유율"
+   ],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "TV 사업이 속한 삼성전자의 VD·DA 사업부는 지난 3분기 2000억원의 손실을 냈다.",
+    "이 보고서에 따르면 삼성전자의 전년 동기 대비 TV 출하량은 49% 증가하며 글로벌 1위 자리를 지켜냈다",
+    "LG전자의 3분기 3000달러(약 400만원) 이상 제품 출하량은 전년 동기 대비 51% 증가했다",
+    "삼성전자의 TV·가전을 포함하는 VD·DA 부문은 올해 1~3분기 합산 100억원 영업손실을 기록했다.",
+    "업계 관계자는 “LG전자는 2013년부터 OLED TV를 상용화한 이후 글로벌 1위를 줄곧 유지하고 있다”며 “고부가가치 TV로 프리미엄 TV 시장 점유율을 지키는 전략”이라고 설명했다.",
+    "박형우 SK증권 애널리스트는 지난 10월 LG전자 3분기 실적 발표 이후 “TV 원재료인 패널 공급사들이 가격인상을 요구하고 있다”며 “또 패널 외 원가 부담도 상승 중”이라고 설명했다"
+   ],
+   "og_date": "2026-12-11T14:53:36+09:00"
+  },
+  {
+   "url": "https://www.mk.co.kr/article/12231910",
+   "naver_url": "https://n.news.naver.com/mnews/article/009/0005776596?sid=110",
+   "title": "삼성전자 19조 ‘통큰 투자’…모덱서스 인수가 성공을 거두려면 [기자...",
+   "desc": "버티브와 슈나이더일렉트릭 같은 글로벌 기업들이 이미 제품과 고객망, 현장 실적을 쌓아온 상황에서 한국... 첫째, 삼성전자와 LG전자는 기존에 보유한 기술은 물론 관계사들의 기술도 활용해야 한다. 가전사업에서...",
+   "published": "2026-12-11T14:48+09:00",
+   "host": "www.mk.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [
+    "인수"
+   ],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "삼성전자 19조 ‘통큰 투자’…모덱서스 인수가 성공을 거두려면 [기자24시] - 매일경제",
+    "오피니언 > 기자칼럼 삼성전자 19조 ‘통큰 투자’…모덱서스 인수가 성공을 거두려면 [기자24시]",
+    "첫째, 삼성전자와 LG전자는 기존에 보유한 기술은 물론 관계사들의 기술도 활용해야 한다",
+    "둘째, 삼성과 LG가 국내에서 AI 데이터센터를 직접 건설하는 사업에 참여한다는 점을 기회로 삼아야 한다",
+    "거대한 AI 전환의 시대에 삼성과 LG가 반드시 성공을 거두길 바란다.",
+    "삼성전자는 냉각장비 시장에 진입하기 위해 미국 공조업체 모덱서스를 인수했으며, LG전자도 칠러 생산라인을 미국에 구축하여 이 시장에 본격적으로 진출하고 있다."
+   ],
+   "og_date": "2026-12-11T14:47:12+09:00"
+  },
+  {
+   "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180108.html",
+   "naver_url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180108.html",
+   "title": "온라인 큰손 늘었다…신세계몰, 500만원 이상 상품 주문액 70% 증가",
+   "desc": "전체 주문금액에서 500만원 이상 상품이 차지하는 비중은 2년 전보다 3배 이상 커졌다. 300만원 이상 상품의... 예물과 혼수 수요가 고급 시계와 가구·가전 등으로 확대되면서 젊은 층의 온라인 프리미엄 소비도 늘어난...",
+   "published": "2026-12-11T14:32+09:00",
+   "host": "digitalchosun.dizzo.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125612?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/011/0004691883?sid=101",
+   "title": "비트코인 급락에 국내 DAT 기업 비상…투자 손실률 최대 60%",
+   "desc": "기업용 AI 에이전트 중심 조직개편을 마치며 수익화 경쟁에 불을 붙였다. 개인용 AI와 달리 구독제 유료... 또한 구글·삼성전자(005930)와 협업한 AI 안경 ‘인텔리전트 아이웨어’를 한미 양국에 동시 출시하며 기술...",
+   "published": "2026-12-11T14:24+09:00",
+   "host": "www.sedaily.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.mt.co.kr/living/2026/12/11/2026121113594031742",
+   "naver_url": "https://n.news.naver.com/mnews/article/008/0005454136?sid=101",
+   "title": "2030대 1000만원짜리 시계, 클릭 한 번에 산다... 신세계몰 명품 주문 급...",
+   "desc": "전체 주문금액에서 500만원 이상 고가 상품이 차지하는 비중도 2년 만에 3배 이상 커졌다. 300만원 이상 상품... 최근 2년간 혼인율이 높아져 예물이나 혼수로 활용할 수 있는 고급 시계와 가구·가전까지 온라인에서...",
+   "published": "2026-12-11T14:04+09:00",
+   "host": "www.mt.co.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.wikitree.co.kr/articles/1182428",
+   "naver_url": "https://www.wikitree.co.kr/articles/1182428",
+   "title": "고양시, 우수중소기업 7곳 선정…운전자금·세제 혜택 지원",
+   "desc": "이미용 가전을 직접 기획하고 개발하며 제품 설계부터 사후서비스까지 전 과정을 책임지는 사업 구조를 갖추고 있다. 주식회사 우시옵토코리아는 LED 조명과 전광판, 카메라, AI 인식 연계 기술을 바탕으로 주차장용 표시장...",
+   "published": "2026-12-11T14:02+09:00",
+   "host": "www.wikitree.co.kr",
+   "questions": [
+    "X2"
+   ],
+   "queries": [
+    "AI 표시 기준 가전"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.mk.co.kr/article/12231850",
+   "naver_url": "https://n.news.naver.com/mnews/article/009/0005776553?sid=103",
+   "title": "“수백만원짜리 옷 입지도 않고 사?”…신세계몰, 고가액 주문 늘었다",
+   "desc": "올해 300만원 이상 의류 주문건수 2배 예물·혼수·가구·가전도 온라인 구매 최근 SSG닷컴에서 독립한... 전체 주문금액에서 해당 상품이 차지하는 비중도 2년 전보다 3배 넘게 커졌다. 300만원 이상 상품 주문금액은 2년...",
+   "published": "2026-12-11T13:42+09:00",
+   "host": "www.mk.co.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121101223.html",
+   "naver_url": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121101223.html",
+   "title": "의학·건축·AI 결합 '치유하는 집'…대한휴먼해비타트의학회 창립 세미...",
+   "desc": "서옥기 삼성전자 시니어 프로는 스마트싱스로 연결된 가전과 센서가 거주자의 생활 패턴 변화를 감지해 가족의 돌봄을 지원하는 사례를 발표했다. ▶연간17조, 매년 커지는 시니어 케어 시장…케어닥 성공 노하우...",
+   "published": "2026-12-11T12:20+09:00",
+   "host": "realty.chosun.com",
+   "questions": [
+    "S3"
+   ],
+   "queries": [
+    "삼성전자 스마트싱스 발표"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10966793?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/016/0002735840?sid=103",
+   "title": "‘헤어드라이어 비싸면 더 잘 마를까?’ 10종 비교해보니…뜻밖의 결과",
+   "desc": "한국소비자원은 시중에 판매 중인 BLDC 모터 적용 헤어드라이어 10개 제품의 품질과 안전성 등을 시험... 마찰 부품이 없어 소음과 발열이 적고 에너지 효율이 높아 최근 생활가전에 널리 사용되고 있다. 시험 결과...",
+   "published": "2026-12-11T12:17+09:00",
+   "host": "biz.heraldcorp.com",
+   "questions": [
+    "X4"
+   ],
+   "queries": [
+    "한국소비자원 가전 비교"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://biz.sbs.co.kr/article_hub/20000352180?division=NAVER",
+   "naver_url": "https://n.news.naver.com/mnews/article/374/0000548832?sid=101",
+   "title": "[이 시각 주요 뉴스]",
+   "desc": "한편, 롯데온과 코웨이에서도 개인정보 유출이 발생했습니다. ◇ 조원태, 호반 겨냥 견제구…\"실적 보면 아실 것\" 한진그룹 조원태 회장이 호반그룹과의 한진칼 지분 경쟁에서 자신감을 드러냈습니다. 양측의 경영권...",
+   "published": "2026-12-11T11:38+09:00",
+   "host": "biz.sbs.co.kr",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180076.html",
+   "naver_url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180076.html",
+   "title": "샤오미코리아, '클립형 무선 이어폰·41mm 스마트워치' 출시",
+   "desc": "성열휘 기자 | 샤오미코리아가 오픈형 무선 이어폰 '샤오미 클립 이어폰'과 스마트워치 '샤오미 워치 S5 41mm'를 국내 출시했다고 지난 10일 밝혔다. 한쪽 무게 5.5g의 클립형 이어폰은 최대 38시간 재생과 고해상도...",
+   "published": "2026-12-11T11:30+09:00",
+   "host": "digitalchosun.dizzo.com",
+   "questions": [
+    "C4"
+   ],
+   "queries": [
+    "샤오미 코리아 출시"
+   ],
+   "also": [],
+   "cues": [
+    "출시"
+   ],
+   "q_title": [
+    "C4"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "샤오미코리아, '클립형 무선 이어폰·41mm 스마트워치' 출시-디지틀조선일보(디조닷컴 dizzo.com)",
+    "IT 샤오미코리아, '클립형 무선 이어폰·41mm 스마트워치' 출시",
+    "샤오미 워치 S5 41mm, 체온·심박수·수면 관리 기능 탑재",
+    "샤오미코리아가 오픈형 무선 이어폰 '샤오미 클립 이어폰'과 스마트워치 '샤오미 워치 S5 41mm'를 국내 출시했다고 지난 10일 밝혔다",
+    "먼저 샤오미 클립 이어폰은 귀에 걸어 사용하는 오픈형 무선 이어폰이다",
+    "전용 Xiaomi Earbuds 앱을 통해 이어버드 제스처를 사용자 취향에 맞게 설정할 수 있다."
+   ]
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612114158O",
+   "naver_url": "https://n.news.naver.com/mnews/article/015/0005364676?sid=101",
+   "title": "로보락코리아, 2026년형 플래그십 3종·구독 서비스로 국내 시장 공략",
+   "desc": "로보락은 올해 플래그십 로봇청소기 ‘S10 MaxV Ultra’(S10 맥스V 울트라), ‘S10 MaxV Slim’(S10 맥스V 슬림), ‘로보락 S10 MaxV Ultra Steam’(로보락 S10 맥스V 울트라 스팀) 등 3종을 출시했다. 상반기에 출시한 ‘S10 MaxV...",
+   "published": "2026-12-11T11:28+09:00",
+   "host": "www.hankyung.com",
+   "questions": [
+    "C1"
+   ],
+   "queries": [
+    "로보락 출시"
+   ],
+   "also": [],
+   "cues": [
+    "구독"
+   ],
+   "q_title": [
+    "C1"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "로보락코리아, 2026년형 플래그십 3종·구독 서비스로 국내 시장 공략 | 한국경제",
+    "글로벌 스마트 홈 브랜드 로보락(Roborock)의 한국지사 로보락코리아는 올해 플래그십 라인업 3종을 선보인 데 이어 구독 서비스를 도입하고, TV 광고와 스포츠 연계 행사를 통해 소비자 접점을 넓히고 있다고 11일 밝혔다.",
+    "로보락은 올해 플래그십 로봇청소기 ‘S10 MaxV Ultra’(S10 맥스V 울트라), ‘S10 MaxV Slim’(S10 맥스V 슬림), ‘로보락 S10 MaxV Ultra Steam’(로보락 S10 맥스V 울트라 스팀) 등 3종을 출시했다.",
+    "로보락은 일상 속 브랜드 경험을 확대하기 위한 다양한 마케팅 활동도 진행하고 있다.",
+    "지난 10월 공개한 TV 광고 캠페인 ‘당신의 삶속으로보락’에서는 브랜드명을 활용한 ‘제로보락’, ‘프로보락’, ‘히어로보락’ 등의 콘셉트를 통해 청소 과정의 편의 기능을 소개했다.",
+    "앞서 지난 7월에는 대전 한화생명 볼파크에서 ‘로보락 X 한화이글스 브랜드데이’를 개최하고 실제 주거환경을 재현한 제품 체험 공간을 운영했다"
+   ],
+   "og_date": "2026-12-11T11:27:46+09:00"
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125561?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/011/0004691853?sid=101",
+   "title": "“500만원 넘어도 온라인서 산다”…신세계몰 고가 상품 주문액 70% 늘어",
+   "desc": "전체 주문금액에서 이들 상품이 차지하는 비중은 2년 전의 3배 이상으로 커졌다. 300만 원 이상 상품... 예물·혼수로 활용할 수 있는 고급 시계와 가구·가전 등을 온라인에서 구매하는 수요도 나타났다는 설명이다....",
+   "published": "2026-12-11T11:28+09:00",
+   "host": "www.sedaily.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.etnews.com/20261211000157",
+   "naver_url": "https://n.news.naver.com/mnews/article/030/0003495973?sid=101",
+   "title": "신세계몰, 500만원 이상 고가 상품 주문 70% 증가…“프리미엄 소비 확산...",
+   "desc": "전체 주문금액에서 해당 상품이 차지하는 비중도 2년 전보다 3배 이상 커졌다. 300만원 이상 상품 성장세도... 혼인율 상승과 맞물려 예물용 고급 시계뿐 아니라 혼수용 가구와 가전까지 온라인으로 구매하는 소비자가...",
+   "published": "2026-12-11T11:20+09:00",
+   "host": "www.etnews.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sidae.com/article/2026121111055876539",
+   "naver_url": "https://n.news.naver.com/mnews/article/417/0001167603?sid=101",
+   "title": "SSG닷컴서 독립한 신세계몰, 프리미엄 고객 잡는다",
+   "desc": "전체 화장품 주문액에서 차지하는 비중은 약 1.6배로 커졌다. 올해 20·30대의 500만~1000만원 미만 상품 주문건수는 전년 동기 대비 20% 가까이 증가했다. 예물·혼수용 고급 시계와 가구, 가전제품까지 온라인 구매 품목이...",
+   "published": "2026-12-11T11:17+09:00",
+   "host": "www.sidae.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25486704",
+   "naver_url": "https://n.news.naver.com/mnews/article/025/0003571857?sid=105",
+   "title": "“AI 버핏, 삼전 주가 분석해줘”…이 명령어로 연 66% 벌었다",
+   "desc": "더 자세한 내용은 더중앙플러스(The Joongang Plus) 구독 후 보실 수 있습니다. 세상을 떠난 워런 버핏... (계속) “삼성전자 종목 분석해줘” 프롬프트를 입력하니 AI 버크셔가 22개 스킬 중 ‘investment-research’를...",
+   "published": "2026-12-11T11:03+09:00",
+   "host": "www.joongang.co.kr",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.asiatime.co.kr/article/20261211500098",
+   "naver_url": "https://www.asiatime.co.kr/article/20261211500098",
+   "title": "젠틀몬스터 'AI 안경' 한·미 정식 출시…일상 파고드는 차세대 웨어러...",
+   "desc": "양쪽 안경다리에는 소리 누출을 최소화하면서도 주변 소리를 함께 들을 수 있는 오픈 이어 스피커 2개와... 강남, 삼성스토어 홍대점 등 체험 및 판매 채널이 순차 확대된다. 미국에서도 로스앤젤레스(LA) 멜로즈 애비뉴...",
+   "published": "2026-12-11T11:02+09:00",
+   "host": "www.asiatime.co.kr",
+   "questions": [
+    "S5"
+   ],
+   "queries": [
+    "삼성스토어 오픈"
+   ],
+   "also": [],
+   "cues": [
+    "출시"
+   ],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125545?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/011/0004691836?sid=101",
+   "title": "휴머노이드 ‘개발’서 ‘양산’으로…CES 2027서 로봇 패권 경쟁 막 오...",
+   "desc": "대규모 양산과 시장 선점 경쟁으로 접어든다. 내년 1월 열리는 세계 최대 정보기술(IT)·가전 전시회... 삼성전자(005930)와 LG전자(066570), 현대차(005380)그룹 등 국내 대표 기업은 물론 글로벌 빅테크까지 총출동해 로봇...",
+   "published": "2026-12-11T11:00+09:00",
+   "host": "www.sedaily.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 시장 규모 국내",
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261211_0003905068",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014377672?sid=101",
+   "title": "AI 해킹 위협…\"방어 넘어 피해 최소화 노력 필요\"",
+   "desc": "생활가전 렌털기업 코웨이 모바일 주문서비스에 대한 외부 공격으로 고객 약 7만8000명의 개인정보가... 이어 \"무엇보다 경영진이 개인정보보호를 단순한 규제 대응이나 비용의 문제가 아니라 기업의 지속가능성을...",
+   "published": "2026-12-11T10:46+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 인증 규제"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.econotelling.com/news/articleView.html?idxno=21863",
+   "naver_url": "https://www.econotelling.com/news/articleView.html?idxno=21863",
+   "title": "[농협 60년사] (123) 구판장 운영",
+   "desc": "한편 1987년 4월 1일 자로 연쇄점 업무가 온라인화되면서 고객관리에 효율화를 기할 수 있게 돼 대고객... 1983년도에는 가구·가전·주방기구 등의 혼수용품을 저렴한 가격으로 공급함으로써 조합원 자녀의 혼수품...",
+   "published": "2026-12-11T10:38+09:00",
+   "host": "www.econotelling.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.news2day.co.kr/article/20261211500093",
+   "naver_url": "https://www.news2day.co.kr/article/20261211500093",
+   "title": "[N2 증시 풍향계] 자동차 관련주 연일 ‘불기둥’…엔키화이트햇 200%대...",
+   "desc": "규제 대상에는 비야디(BYD)와 지리자동차, 상하이자동차(SAIC), 샤오미자동차, 샤오펑 등 중국 주요 자동차... 금융감독원 전자공시시스템에 따르면 한화갤러리아는 전일 파이브가이즈 국내 운영사인 에프지코리아...",
+   "published": "2026-12-11T10:28+09:00",
+   "host": "www.news2day.co.kr",
+   "questions": [
+    "C4"
+   ],
+   "queries": [
+    "샤오미 코리아 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.mediapen.com/news/view/1144092",
+   "naver_url": "https://www.mediapen.com/news/view/1144092",
+   "title": "[2026 세계시장 성적표⑤]삼성·LG OLED 매출 64%…중국 추격 속 고부가 ...",
+   "desc": "신제품 출시 일정에 크게 영향을 받는다는 사실을 보여준다. 다만 중국 기업의 추격도 만만치 않다. 중국 BOE와 비전옥스, TCL CSOT 등은 생산시설 투자와 기술 개발을 통해 OLED 사업을 확대하고 있다. 중국 업체가...",
+   "published": "2026-12-11T10:26+09:00",
+   "host": "www.mediapen.com",
+   "questions": [
+    "C5",
+    "X3"
+   ],
+   "queries": [
+    "TCL 한국 신제품",
+    "TCL 한국 출시",
+    "중국 TV 한국 시장"
+   ],
+   "also": [],
+   "cues": [
+    "매출"
+   ],
+   "q_title": [
+    "X3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "[2026 세계시장 성적표⑤]삼성·LG OLED 매출 64%…중국 추격 속 고부가 시장서 승부",
+    "삼성디스플레이 세계 OLED 매출점유율 44% 전망…LG디스플레이 20%",
+    "중국 업체가 액정표시장치(LCD) 시장을 장악한 가운데, 삼성디스플레이와 LG디스플레이는 고부가가치 OLED시장에서 경쟁력을 확보하는 전략을 강화하고 있다.",
+    "◆삼성 OLED 매출점유율 44%…LG 20% 전망",
+    "TV 시장이 중국 제조업체 위주로 재편되고 있는 만큼, 삼성디스플레이와 LG디스플레이는 대형 패널 생산경험과 고객기반을 활용, 새로운 IT용 OLED 시장을 공략하고 있다.",
+    "LG디스플레이는 11.8%를 기록했고, 중국 패널업체의 합산 점유율은 41.3%였다."
+   ]
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2659790",
+   "naver_url": "https://www.etoday.co.kr/news/view/2659790",
+   "title": "‘온라인도 프리미엄’ 신세계몰 고가 상품 주문액↑",
+   "desc": "최근 3년간 각 1~11월 기준 판매 데이터를 분석했을 때 이들 상품이 차지하는 비중도 2년 새 3배 넘게... 2년간 혼인율이 높아지면서 예물이나 혼수로 활용할 수 있는 고급 시계와 가구·가전까지 온라인에서 구매한...",
+   "published": "2026-12-11T10:20+09:00",
+   "host": "www.etoday.co.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://dealsite.co.kr/articles/174500",
+   "naver_url": "https://dealsite.co.kr/articles/174500",
+   "title": "[오늘의 유통가] 온라인 쇼핑도 프리미엄…신세계몰 고가 상품 주문↑外",
+   "desc": "◆코웨이라이프솔루션, 유학네트 제휴로 교육 혜택 확대 코웨이라이프솔루션이 유학네트와 업무협약을... ◆우아한형제들, 우리카드와 이용 실적 없는 전용 신용카드 출시 우아한형제들이 지난 10일 우리카드와...",
+   "published": "2026-12-11T09:52+09:00",
+   "host": "dealsite.co.kr",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 실적",
+    "코웨이 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.ajunews.com/view/20261211093717094",
+   "naver_url": "https://www.ajunews.com/view/20261211093717094",
+   "title": "쿠쿠, '2026 연말감사제' 진행…음처기 등 인기 가전 최대 73% 할인",
+   "desc": "쿠쿠의 음식물처리기는 '실제 사용해 본 고객'들을 대상으로 한 주요 소비자 만족도 조사에서 1위를 차지해... 눈여겨본 가전이나 새해를 앞두고 교체를 고민해 온 제품을 이번 연말감사제에서 합리적인 조건으로...",
+   "published": "2026-12-11T09:40+09:00",
+   "host": "www.ajunews.com",
+   "questions": [
+    "X4"
+   ],
+   "queries": [
+    "가전 구매 조건 조사"
+   ],
+   "also": [],
+   "cues": [
+    "진행",
+    "할인"
+   ],
+   "q_title": [
+    "X4"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "쿠쿠, '2026 연말감사제' 진행…음처기 등 인기 가전 최대 73% 할인 | 아주경제",
+    "쿠쿠는 오는 30일까지 공식 온라인몰 쿠쿠몰에서 인기 가전을 최대 73% 할인하는 ‘2026 연말감사제’를 진행한다고 11일 밝혔다.",
+    "쿠쿠는 올 한 해 고객 성원에 보답하고자 ‘에코웨일 큐브 음식물처리기’와 인덕션레인지·밥솥 등 주방가전을 비롯해 청소기·공기청정기 등 생활가전과 이미용·건강가전을 두루 준비했다",
+    "요리부터 주방 뒷정리, 집 안 청소까지 매일 손이 가는 가전을 쿠쿠몰 단독 특가로 선보인다.",
+    "쿠쿠의 음식물처리기는 '실제 사용해 본 고객'들을 대상으로 한 주요 소비자 만족도 조사에서 1위를 차지해 단순 판매량만 많은 것이 아닌 실제 만족도가 높은 제품임을 입증했다",
+    "LG 3개 공익재단 이사장에 이명관 전 LG인화원장 美 시민권 포기한 이재용 장남, 이번엔 중동 파병 자원 기자의 다른기사"
+   ],
+   "og_date": "2026-12-11T09:38:21+09:00"
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026121109300407262",
+   "naver_url": "https://n.news.naver.com/mnews/article/138/0002251762?sid=101",
+   "title": "명품백부터 1000만원대 카메라까지…신세계몰, 고가 상품 주문금액 ‘쑥...",
+   "desc": "전체 주문금액에서 이들 상품이 차지하는 비중도 2년 새 3배 넘게 커졌다. 300만원 이상 상품 주문금액은... 신세계몰은 예물이나 혼수로 활용할 수 있는 고급 시계와 가구·가전 등을 온라인에서 구매하는 사례가...",
+   "published": "2026-12-11T09:39+09:00",
+   "host": "www.ddaily.co.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://theopiniontimes.news/%eb%a9%94%ed%83%80-%eb%ae%a4%ec%a6%88-%ea%b5%ad%eb%82%b4-%ec%b6%9c%ec%8b%9c-ai-%eb%b9%84%ec%84%9c-%ec%a0%84%ec%9f%81-%ec%8a%b9%eb%b6%80%ec%b2%98%eb%8a%94-%eb%82%b4-%ec%95%b1/",
+   "naver_url": "https://theopiniontimes.news/%eb%a9%94%ed%83%80-%eb%ae%a4%ec%a6%88-%ea%b5%ad%eb%82%b4-%ec%b6%9c%ec%8b%9c-ai-%eb%b9%84%ec%84%9c-%ec%a0%84%ec%9f%81-%ec%8a%b9%eb%b6%80%ec%b2%98%eb%8a%94-%eb%82%b4-%ec%95%b1/",
+   "title": "메타 뮤즈·제미나이·닷츠 한 달 새 줄상륙…'가장 똑똑한 비서'보다 '...",
+   "desc": "유료 구독을 염두에 둔 글로벌 비서들과 이용자층이 겹칠 가능성이 있다. 기기 경쟁도 막을 올렸다. 삼성전자는 뮤즈 출시와 같은 날 구글과 손잡고 젠틀몬스터가 디자인에 참여한 제미나이 탑재 AI 안경 '인텔리전트...",
+   "published": "2026-12-11T09:12+09:00",
+   "host": "theopiniontimes.news",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026121016162095891",
+   "naver_url": "https://news.mtn.co.kr/article/2026121016162095891",
+   "title": "이제훈 파버나인 대표 \"내년 실적 반등 기대…추가 자사주 매입도 검토...",
+   "desc": "■ 올해 실적 부진 딛고 내년 반등… TV·GE가전·자동차·ESS '사중주'내년 실적 개선의 핵심 동력은 크게 네 가지다. 우선 삼성전자 2027년형 신규 프리미엄 TV(65·75·85인치 특수 표면처리 공법) 수주를 확정 지어 연간...",
+   "published": "2026-12-11T09:02+09:00",
+   "host": "news.mtn.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [
+    "실적"
+   ],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.viva100.com/article/20261211500020",
+   "naver_url": "https://www.viva100.com/article/20261211500020",
+   "title": "명품백부터 라이카까지…신세계몰 500만원 이상 상품 주문액 70%↑",
+   "desc": "가구·가전을 온라인에서 구매하는 수요가 나타났다고 설명했다. 한편 신세계몰의 지난해 12월 ‘선물하기’ 주문에서 명품 화장품이 차지한 비중은 48%였다. 올해 1~11월 월평균보다 약 5%포인트 높다. 신세계몰은...",
+   "published": "2026-12-11T08:44+09:00",
+   "host": "www.viva100.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261211_0003904701",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014377146?sid=101",
+   "title": "1000만원 시계 믿고 사는 신세계몰…고가품 주문액 70%↑",
+   "desc": "가구, 가전 등을 온라인에서 구매하는 것으로 분석했다. 연말 선물용으로도 프리미엄 상품을 찾는 수요가 나타나고 있다. 신세계몰의 지난해 12월 선물하기 주문 가운데 명품 화장품이 차지한 비중은 48%로, 올해 1...",
+   "published": "2026-12-11T08:28+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/distribution/6383395",
+   "naver_url": "https://n.news.naver.com/mnews/article/421/0009339358?sid=101",
+   "title": "\"명품·혼수도 온라인으로\"…신세계몰, 500만원 이상 상품 주문액 70%↑",
+   "desc": "전체 주문금액에서 해당 상품이 차지하는 비중도 2년 새 3배 이상 커졌다. 300만 원 이상 상품 주문금액은... 예물이나 혼수로 활용할 수 있는 고급 시계와 가구·가전까지 온라인에서 구매하는 모습이다. 가격 경쟁력과...",
+   "published": "2026-12-11T08:24+09:00",
+   "host": "www.news1.kr",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 온라인 비중"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "http://www.inews24.com/view/2035583",
+   "naver_url": "https://n.news.naver.com/mnews/article/031/0001083127?sid=101",
+   "title": "대만, 한국산 냉연강판 반덤핑 조사…전기강판 이어 1년 새 두 번째",
+   "desc": "조사 대상은 두께 0.13~3.7㎜의 냉연강판으로 자동차와 가전, 전자제품, 건축 내장재 등에 두루 쓰인다. 관련... 중국강철은 2022년부터 올해 상반기까지 한국·중국산 수입이 크게 늘어 점유율이 높아졌고 국산보다 싼...",
+   "published": "2026-12-11T07:00+09:00",
+   "host": "www.inews24.com",
+   "questions": [
+    "X3"
+   ],
+   "queries": [
+    "중국 가전 한국 점유율"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0102_202612110640113970",
+   "naver_url": "https://n.news.naver.com/mnews/article/052/0002445278?sid=101",
+   "title": "삼전닉스 장기계약도 매출 인식 시점 불확실? \"빅테크들도 빚 내야\"",
+   "desc": "물론 이게 누적되면 상당한 반복 매출 형태로 마치 구독처럼 진짜로 그렇게 들어오겠지만 당장 그게 매출이... 그러면 삼성전자, 하이닉스는 이미 LTA, 롱텀 어그리먼트, 장기 계약되어 있기 때문에 걱정 마라고 했는데 그...",
+   "published": "2026-12-11T06:40+09:00",
+   "host": "www.ytn.co.kr",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [
+    "매출"
+   ],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612110623104903",
+   "naver_url": "https://n.news.naver.com/mnews/article/014/0005617666?sid=101",
+   "title": "반도체 다음은 로봇주?…전문가가 내다본 내년 투자 기회",
+   "desc": "다만 내년 초 세계 최대 가전·IT 전시회 CES를 앞두고 투자 비중을 조절할 필요가 있다는 조언도 나왔다.... 삼성전자가 반등하면서 HD현대일렉트릭과 가온전선, LS일렉트릭, 효성중공업 등 주요 전력설비 종목에서도...",
+   "published": "2026-12-11T06:36+09:00",
+   "host": "www.fnnews.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261210000744",
+   "naver_url": "https://www.newspim.com/news/view/20261210000744",
+   "title": "메타버스 이어 가상 아이돌도 접는다…넷마블, 게임에 자원 집중",
+   "desc": "지난 2021년 코웨이와 시너지를 기대하며 합작한 화장품 회사 힐러비를 설립했지만 설립 이후 한 번도... 당초 올해 하반기 출시가 예정됐던 신작 3종을 내년으로 연기하면서 내년에 총 13종의 신작을 출시하는 데 자원을...",
+   "published": "2026-12-11T06:00+09:00",
+   "host": "www.newspim.com",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211029002?wlog_tag3=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/081/0003707987?sid=101",
+   "title": "“예약·쇼핑·결제 다~ 해줘”… AI비서 발품 전쟁 승부수",
+   "desc": "이용량을 늘리려면 유료로 구독해야 한다. 온라인 예약을 안 받는 식당을 예약하려면 피클이 유리하다.... AI 비서를 구동할 기기 경쟁도 본격화했다. 삼성전자는 이날 구글·젠틀몬스터와 함께 제미나이를 탑재한 AI...",
+   "published": "2026-12-11T05:04+09:00",
+   "host": "www.seoul.co.kr",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261210_0003903100",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014376976?sid=101",
+   "title": "삼성 휴머노이드 예고에 로봇주 '들썩'…\"급등주 추격은 자제해야\"",
+   "desc": "크다\"며 \"삼성전자가 로봇 사업부를 키우고 관련 기업과 협력하며 공장 투입과 가전 연계, 메모리 등 반도체... 염 이사는 로봇주 급등세에 대해서는 당장의 실적 가시성과 변동성 위험을 경계하며 신중한 접근을 주문했다....",
+   "published": "2026-12-11T01:15+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261210_0003903686",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014376975?sid=101",
+   "title": "\"반도체 이어 로봇이 증시 이끈다\"…전문가가 짚은 로봇주 투자 기회",
+   "desc": "구독자 304만명을 보유한 유튜브 채널 '삼프로TV 3PROTV'에 출연한 이주연 M인베스트먼트 대표는 \"반도체와 AI... 이어 \"전력 설비 관련 종목들도 대형 반도체주와 거의 동일하게 움직인다고 보면 된다\"며 \"삼성전자가...",
+   "published": "2026-12-11T01:10+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612110024191177",
+   "naver_url": "https://n.news.naver.com/mnews/article/014/0005617636?sid=101",
+   "title": "'일하는 AI'·양산 앞둔 로봇…60주년 CES에 글로벌 기업들 4100곳 참가",
+   "desc": "국내 기업들은 개막에 앞서 신제품과 기술을 선보인다. 삼성전자는 전시회 개막에 앞서 4일 윈... CTA는 삼성전자가 TV·생활가전·모바일 기기를 아우르는 AI 비전을 제시하고 새로운 AI 기반 TV를 공개할 것으로...",
+   "published": "2026-12-11T00:46+09:00",
+   "host": "www.fnnews.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 신제품"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "http://www.segyebiz.com/newsView/20261210520109?OutUrl=naver",
+   "naver_url": "http://www.segyebiz.com/newsView/20261210520109?OutUrl=naver",
+   "title": "샤오미코리아, 오픈형 ‘샤오미 클립 이어폰’ 국내 출시",
+   "desc": "‘샤오미 워치 S5 41㎜’ 동시 출시 ‘샤오미 클립 이어폰’ 제품 이미지. 샤오미코리아 제공 샤오미코리아는 주얼리를 닮은 디자인에 한쪽 5.5g의 가벼운 착용감을 갖춘 오픈형 무선 이어폰 ‘샤오미 클립 이어폰’...",
+   "published": "2026-12-10T21:36+09:00",
+   "host": "www.segyebiz.com",
+   "questions": [
+    "C4"
+   ],
+   "queries": [
+    "샤오미 코리아 신제품",
+    "샤오미 코리아 출시"
+   ],
+   "also": [],
+   "cues": [
+    "출시",
+    "오픈"
+   ],
+   "q_title": [
+    "C4"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "샤오미코리아, 오픈형 ‘샤오미 클립 이어폰’ 국내 출시 - 세계일보",
+    "샤오미코리아는 주얼리를 닮은 디자인에 한쪽 5.5g의 가벼운 착용감을 갖춘 오픈형 무선 이어폰 ‘샤오미 클립 이어폰’를 출시했다고 10일 밝혔다.",
+    "통화 시에는 3개의 마이크와 음성 픽업 유닛(VPU), AI 통화 소음 감소 기술을 활용해 주변 소음을 줄인다",
+    "샤오미는 이날 클래식한 시계 디자인에 건강·수면 관리 기능을 더한 스마트워치 ‘샤오미 워치 S5 41㎜’도 내놨다",
+    "20261210520109 0511020000000 0 2026-12-10 21:34:26 2026-12-10 21:34:25 0 샤오미코리아, 오픈형 ‘샤오미 클립 이어폰’ 국내 출시 Cube 오현승 7a50dcea-3a2d-419a-b270-32e259021dee hsoh@segye.com"
+   ],
+   "og_date": "2026-12-10 21:34:26"
+  },
+  {
+   "url": "https://www.hani.co.kr/arti/economy/marketing/1291483.html",
+   "naver_url": "https://n.news.naver.com/mnews/article/028/0002836341?sid=101",
+   "title": "삼성전자, 모덱서스 19조 인수 “성장성 높게 봐” “너무 비싸”",
+   "desc": "초대형 인수합병에 나선 것은 삼성전자가 디바이스 경험(DX) 부문의 사업 영역을 넓히려는 전략도 있는 것으로 풀이된다. 스마트폰·티브이(TV)·가전 등에 집중해 온 디엑스 부문이, 성장성이 높은 데이터센터 냉각...",
+   "published": "2026-12-10T19:10+09:00",
+   "host": "www.hani.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략",
+    "삼성전자 가전 실적",
+    "삼성전자 가전 전략 발표"
+   ],
+   "also": [],
+   "cues": [
+    "인수"
+   ],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "삼성전자, 모덱서스 19조 인수 “성장성 높게 봐” “너무 비싸”",
+    "삼성전자가 미국 데이터센터 냉각 전문기업 모덱서스 솔루션스를 인수하는데 약 19조원을 쓰기로 하면서, 막대한 금액을 쏟아부은 배경에 관심이 쏠린다.",
+    "삼성전자의 모덱서스 인수 금액은 파격적인 수준이다",
+    "이번 거래 이전 삼성전자의 역대 최대 인수였던 하만과 비교해도 차이가 크다",
+    "삼성전자는 2016년 11월 미국 전장·오디오 기업 하만을 80억달러에 인수한다고 발표했는데, 당시 하만 경영진은 인수가격이 피이알 17배 수준이라고 설명했다",
+    "한 업계 관계자는 “아무리 시장의 성장성을 고려하더라도 매출의 10배를 주고 샀다는 건 너무 비싸게 샀다는 시각과, 삼성이 그만큼 웃돈을 주고 살 정도라면 성장성을 정말 높게 보거나 절실하게 필요로 했다는 시각이 있다”라고 말했다."
+   ],
+   "og_date": "2026-12-10T19:09:00+09:00"
+  },
+  {
+   "url": "https://www.dailian.co.kr/news/view/1725974/?sc=Naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/119/0003165156?sid=101",
+   "title": "반도체 훈풍에 파운드리 시장 성장…삼성·TSMC 격차 더 벌어져",
+   "desc": "신형 아이폰 출시에 인공지능(AI) 그래픽 처리장치(GPU) 등 출하량 증가에 따라 매출도 늘었단 분석이다.... TSMC와 삼성전자의 5·4나노 이하 첨단공정이 풀가동될 것”이라며 “성숙공정도 일부 소비자 가전제품의...",
+   "published": "2026-12-10T18:38+09:00",
+   "host": "www.dailian.co.kr",
+   "questions": [
+    "S1",
+    "S3"
+   ],
+   "queries": [
+    "삼성 AI 가전 소비자 조사",
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1",
+    "S3"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://idsn.co.kr/news/view/1065592912017786",
+   "naver_url": "https://idsn.co.kr/news/view/1065592912017786",
+   "title": "코웨이 룰루 비데, 절전 기술 적용...21개 제품 에너지소비효율 1등급",
+   "desc": "코웨이가 최근 출시한 ‘룰루 더매너 비데’에는 세정 기능 외에도 향기 분사와 자동탈취 기능이 포함됐다. 사용자가 변좌에 앉으면 이를 감지해 향기를 분사하고 화장실 이용 중 발생하는 악취가스를 흡입해 필터로...",
+   "published": "2026-12-10T18:26+09:00",
+   "host": "idsn.co.kr",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "O1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612101809070647",
+   "naver_url": "https://n.news.naver.com/mnews/article/014/0005617494?sid=101",
+   "title": "K헬스케어 가전·로봇 \"내년 CES도 휩쓴다\"",
+   "desc": "헬스케어가전으로 활용할 것\"이라고 말했다. 한편 CES 2027 전시회는 내년 1월 6일부터 9일까지 베네시안 엑스포 등 미국 라스베이거스 일원에서 열린다. 이번 전시회에는 삼성전자와 현대자동차, LG전자 등 국내 대표...",
+   "published": "2026-12-10T18:09+09:00",
+   "host": "www.fnnews.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 신제품",
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sentv.co.kr/article/view/sentv202612100112",
+   "naver_url": "https://www.sentv.co.kr/article/view/sentv202612100112",
+   "title": "[이슈플러스] ‘19조 베팅’ 다음은…삼성, AI·로봇 추가 빅딜 나올까",
+   "desc": "노태문 사장 체제에서 삼성의 B2B 전략, 어떻게 달라지고 있습니까? [기자] 핵심은 디바이스경험(DX) 부문의 체질 개선입니다. 스마트폰과 가전 중심에서 B2B 신사업으로 무게중심을 옮기고 있습니다. 삼성전자는 어제...",
+   "published": "2026-12-10T18:00+09:00",
+   "host": "www.sentv.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://idsn.co.kr/news/view/1065601671732404",
+   "naver_url": "https://idsn.co.kr/news/view/1065601671732404",
+   "title": "소비자원, 헤어드라이어 10개 제품 비교...건조속도·열풍온도 등 성능...",
+   "desc": "▲ BLDC 헤어드라이어 구매, 선택 가이드(사진: 한국소비자원 제공) 최근 소형·경량화와 고속회전이 가능한... 생활가전에 활용되고 있다. 시험 결과 조사 대상 제품 모두 전기용품 안전기준을 충족했으나 주요...",
+   "published": "2026-12-10T17:30+09:00",
+   "host": "idsn.co.kr",
+   "questions": [
+    "X4"
+   ],
+   "queries": [
+    "가전 구매 조건 조사",
+    "한국소비자원 가전 비교"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "X4"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050313.html",
+   "naver_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050313.html",
+   "title": "위기의 韓 반도체 … 삼성 파운드리, TSMC와 격차 더 벌어져 점유율 5%도...",
+   "desc": "신형 아이폰 출시와 AI 그래픽처리장치(GPU) 출하량 증가가 실적을 견인한 것으로 풀이된다. 웨이퍼... TSMC와 삼성전자의 5나노·4나노 이하 첨단공정이 풀가동될 것으로 내다봤다. 성숙공정 역시 일부 소비자 가전...",
+   "published": "2026-12-10T17:24+09:00",
+   "host": "biz.newdaily.co.kr",
+   "questions": [
+    "S1",
+    "S3"
+   ],
+   "queries": [
+    "삼성 AI 가전 소비자 조사",
+    "삼성전자 가전 실적",
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [
+    "점유율"
+   ],
+   "q_title": [
+    "S1",
+    "S3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "위기의 韓 반도체 … 삼성 파운드리, TSMC와 격차 더 벌어져 점유율 5%도 위태 | 뉴데일리",
+    "TSMC 3분기 점유율 74%로 확대 … 삼성은 5.4%로 하락삼성·TSMC 격차 전분기보다 2%p 확대 … SMIC와는 0.3%p 차글로벌 파운드리 매출 13.9% 증가 … 첨단 공정 수요가 성장 견인",
+    "글로벌 파운드리(반도체 위탁생산) 시장에서 1위 TSMC와 2위 삼성전자의 격차가 더 벌어졌다",
+    "삼성전자의 3분기 파운드리 매출은 34억3000만달러로 전분기 대비 5.2% 늘었다",
+    "이에 따라 TSMC와 삼성전자의 점유율 격차는 68.6%포인트로 확대됐다",
+    "점유율은 5.1%로 전분기 5.4%보다 소폭 하락했지만 삼성전자와의 격차는 0.3%포인트에 불과하다"
+   ],
+   "og_date": "2026-12-10T17:24:06+09:00"
+  },
+  {
+   "url": "https://economist.co.kr/article/view/ecn202612100047",
+   "naver_url": "https://n.news.naver.com/mnews/article/243/0000107020?sid=105",
+   "title": "삼성전자, 파운드리 점유율 중국 추격 '2위도 위태'",
+   "desc": "TSMC의 매출 증가는 신형 아이폰 출시와 인공지능(AI) 그래픽처리장치(GPU) 등의 지속적인 출하량 증가에... 삼성전자의 5·4나노 이하 첨단공정이 풀가동될 것으로 예상된다\"며 \"성숙공정 역시 일부 소비자 가전...",
+   "published": "2026-12-10T17:19+09:00",
+   "host": "economist.co.kr",
+   "questions": [
+    "S1",
+    "S3"
+   ],
+   "queries": [
+    "삼성 AI 가전 소비자 조사",
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [
+    "점유율"
+   ],
+   "q_title": [
+    "S1",
+    "S3"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "TSMC와 삼성전자 격차 68.6%p로 벌어져",
+    "삼성전자도 HBM4(6세대 고대역폭 메모리)에 탑재되는 4나노 로직 베이스 다이 출하량과 매출 기여도가 증가하면서 34억3000만달러(약 4조5000억원)의 매출을 기록했다",
+    "삼성전자와 TSMC의 시장점유율 격차는 68.6%포인트로, 전 분기(66.6%포인트)보다 2.0%포인트 늘었다.",
+    "삼성전자와의 격차는 단 0.3%포인트로, 매출 차이도 2억4000만달러(약 3000억원)에 불과했다.",
+    "2024년 1분기에만 해도 삼성전자와 SMIC의 격차는 5.3%에 달했다",
+    "당시 삼성전자의 파운드리 점유율은 11.0%, TSMC 61.7%, SMIC 5.7%였다"
+   ],
+   "og_date": "2026-12-10T17:18:09+09:00"
+  }
+ ],
+ "stats_triage": {
+  "A": 10,
+  "B": 42,
+  "C": 0,
+  "similar": 0
+ },
+ "stats_excerpt": {
+  "대상": 10,
+  "ok": 10,
+  "실패": 0
+ }
+}
