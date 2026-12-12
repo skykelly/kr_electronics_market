@@ -1,0 +1,597 @@
+{
+ "date": "2026-12-12",
+ "collected_at": "2026-12-12T19:07+09:00",
+ "lookback_days": 14,
+ "count": 20,
+ "stats": {
+  "S1": {
+   "queries": 13,
+   "api_items": 2100,
+   "in_window": 1052,
+   "kept": 11,
+   "errors": 0
+  },
+  "S2": {
+   "queries": 14,
+   "api_items": 1400,
+   "in_window": 26,
+   "kept": 0,
+   "errors": 0
+  },
+  "S3": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 82,
+   "kept": 0,
+   "errors": 0
+  },
+  "S4": {
+   "queries": 10,
+   "api_items": 941,
+   "in_window": 45,
+   "kept": 0,
+   "errors": 0
+  },
+  "S5": {
+   "queries": 11,
+   "api_items": 1122,
+   "in_window": 22,
+   "kept": 0,
+   "errors": 0
+  },
+  "S6": {
+   "queries": 11,
+   "api_items": 1000,
+   "in_window": 117,
+   "kept": 0,
+   "errors": 0
+  },
+  "S7": {
+   "queries": 11,
+   "api_items": 1181,
+   "in_window": 161,
+   "kept": 5,
+   "errors": 0
+  },
+  "C1": {
+   "queries": 12,
+   "api_items": 1187,
+   "in_window": 53,
+   "kept": 0,
+   "errors": 0
+  },
+  "C2": {
+   "queries": 12,
+   "api_items": 1050,
+   "in_window": 58,
+   "kept": 0,
+   "errors": 0
+  },
+  "C3": {
+   "queries": 12,
+   "api_items": 1076,
+   "in_window": 11,
+   "kept": 0,
+   "errors": 0
+  },
+  "C4": {
+   "queries": 12,
+   "api_items": 1140,
+   "in_window": 109,
+   "kept": 1,
+   "errors": 0
+  },
+  "C5": {
+   "queries": 12,
+   "api_items": 1058,
+   "in_window": 24,
+   "kept": 0,
+   "errors": 0
+  },
+  "C6": {
+   "queries": 40,
+   "api_items": 2003,
+   "in_window": 5,
+   "kept": 0,
+   "errors": 0
+  },
+  "O1": {
+   "queries": 13,
+   "api_items": 1600,
+   "in_window": 588,
+   "kept": 1,
+   "errors": 0
+  },
+  "O2": {
+   "queries": 22,
+   "api_items": 1965,
+   "in_window": 74,
+   "kept": 0,
+   "errors": 0
+  },
+  "O3": {
+   "queries": 22,
+   "api_items": 2092,
+   "in_window": 522,
+   "kept": 0,
+   "errors": 0
+  },
+  "O4": {
+   "queries": 12,
+   "api_items": 998,
+   "in_window": 10,
+   "kept": 0,
+   "errors": 0
+  },
+  "X1": {
+   "queries": 5,
+   "api_items": 600,
+   "in_window": 172,
+   "kept": 1,
+   "errors": 0
+  },
+  "X2": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 55,
+   "kept": 0,
+   "errors": 0
+  },
+  "X3": {
+   "queries": 5,
+   "api_items": 500,
+   "in_window": 101,
+   "kept": 1,
+   "errors": 0
+  },
+  "X4": {
+   "queries": 4,
+   "api_items": 400,
+   "in_window": 68,
+   "kept": 0,
+   "errors": 0
+  }
+ },
+ "items": [
+  {
+   "url": "https://www.tokenpost.kr/news/insights/453871",
+   "naver_url": "https://www.tokenpost.kr/news/insights/453871",
+   "title": "[알파분석] 오픈AI, 기업 매출 목표 42% 미달… 핵심 고객 지출 95% 급감...",
+   "desc": "오픈AI가 11월 한 달간 소비자 구독, 기업 판매, 광고 등 사실상 전 사업 부문에서 4분기 내부 목표에 미달한... 삼성전자와 SK하이닉스는 2025년 10월 오픈AI의 초대형 인프라 사업 '스타게이트'의 메모리 공급 파트너로...",
+   "published": "2026-12-12T14:42+09:00",
+   "host": "www.tokenpost.kr",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [
+    "오픈",
+    "매출"
+   ],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125897?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/011/0004692136?sid=101",
+   "title": "코스피 5% ‘폭락’ “삼전닉스 황금기 ‘이때’ 온다”…AI 전문가가 반...",
+   "desc": "“삼성전자·SK하이닉스 앞으로 4~5년간 황금기” AI 관련 기업들의 주가가 엇갈리는 가운데 AI 산업을 바라보는 투자 기준 자체가 달라져야 한다는 분석이 나왔다. 최근 구독자 약 424만명을 보유한 유튜브 채널...",
+   "published": "2026-12-12T12:36+09:00",
+   "host": "www.sedaily.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.segye.com/newsView/20261212503829?OutUrl=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/022/0004182525?sid=102",
+   "title": "시판 헤어드라이어 10종 건조속도·열풍온도·소음 ‘천차만별’",
+   "desc": "클립아트코리아 저소음·경량화를 앞세운 BLDC 모터 탑재 헤어드라이어가 다양하게 출시되고 있지만... 그 결과 JMW(MCI8A01A), 디베아(PUREJET), 무아스(MHD15), 샤오미(GSHGL01LX), 아이닉(iHD01), 오아(ODRY-007BE), 파테크(PD...",
+   "published": "2026-12-12T12:14+09:00",
+   "host": "www.segye.com",
+   "questions": [
+    "C4",
+    "X4"
+   ],
+   "queries": [
+    "샤오미 코리아 가전 출시",
+    "샤오미 코리아 출시",
+    "한국소비자원 가전 비교"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sentv.co.kr/article/view/sentv202612120020",
+   "naver_url": "https://www.sentv.co.kr/article/view/sentv202612120020",
+   "title": "삼성 '녹스'·LG '쉴드', AI 가전 보안 경쟁 본격화",
+   "desc": "삼성전자는 2024년 이후 출시된 지원 대상 와이파이 가전에 최대 7년간 '원 UI' 무상 업그레이드를 제공한다. LG전자는 LG 쉴드 적용 제품에 정기 보안 업데이트를 하고, 새 취약점이 발견되면 수시로 대응한다. 두...",
+   "published": "2026-12-12T11:40+09:00",
+   "host": "www.sentv.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 인증 규제",
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sentv.co.kr/article/view/sentv202612120019",
+   "naver_url": "https://www.sentv.co.kr/article/view/sentv202612120019",
+   "title": "PS5 86만원 시대, 소니·MS 클라우드 게임으로 눈 돌려",
+   "desc": "AI 데이터센터 수요로 반도체 가격이 오르면서 게임 기기 가격도 함께 뛰고 있다. 고가 콘솔 없이 구독료만... 마이크로소프트(MS) 엑스박스는 삼성전자와 협력하고 있다. 2021년 이후 출시된 삼성 스마트TV에서는 엑스박스...",
+   "published": "2026-12-12T11:34+09:00",
+   "host": "www.sentv.co.kr",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://news.mtn.co.kr/article/2026121116510129255",
+   "naver_url": "https://news.mtn.co.kr/article/2026121116510129255",
+   "title": "삼성전자, 조 단위 인수 '전장·HVAC'에 방점…LG와 각축전 예고",
+   "desc": "/사진제공=뉴스1삼성전자가 2016년 하만(Harman) 인수 이후, 최근 전장과 냉난방공조(HVAC) 사업에 조 단위 투자를 이어가고 있다. 기존에 DX부문을 지탱하던 스마트폰·TV·가전 사업 부진이 장기화 될 것으로 전망되며...",
+   "published": "2026-12-12T10:02+09:00",
+   "host": "news.mtn.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [
+    "인수"
+   ],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "A",
+   "similar": [],
+   "fetch": "ok",
+   "excerpt": [
+    "삼성전자, 조 단위 인수 '전장·HVAC'에 방점…LG와 각축전 예고 | MTN 머니투데이방송",
+    "삼성전자 전장·HVAC 조 단위 인수계약 3건 체결플랙트그룹·ZF ADAS사업·모덱서스 솔루션스 인수모덱서스 CDU 엔비디아 규격 미승인 상태ેણ",
+    "삼성전자가 2016년 하만(Harman) 인수 이후, 최근 전장과 냉난방공조(HVAC) 사업에 조 단위 투자를 이어가고 있다",
+    "앞서 전장과 HVAC 사업에 속도를 내고 있는 LG전자와 미래 먹거리를 두고 각축전이 예상된다.",
+    "12일 업계에 따르면 삼성전자는 지난해부터 현재까지 조 단위 인수 계약을 총 3건 체결했다",
+    "LG전자는 지난 2021년 스마트폰 사업을 철수한 이후 전장사업을 미래사업으로 본격 육성하고 있다"
+   ],
+   "og_date": "2026-12-12T10:00:30+09:00"
+  },
+  {
+   "url": "https://www.sedaily.com/article/20125752?ref=naver",
+   "naver_url": "https://n.news.naver.com/mnews/article/011/0004692110?sid=101",
+   "title": "‘2018년 반도체 악몽’ 재현되나…AI 메모리 피크아웃 가를 ‘3대 시그...",
+   "desc": "삼성전자(005930)는 그해 3분기 17조 5700억 원의 영업이익을 냈다. 반도체 사업에서만 13조 원 넘게 벌었다.... 갭 월드 코너와 기자페이지를 구독해주세요. 어떤 문의든 언제나 환영입니다. 제 메일로 연락주시면 후속...",
+   "published": "2026-12-12T10:01+09:00",
+   "host": "www.sedaily.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612115131i",
+   "naver_url": "https://n.news.naver.com/mnews/article/015/0005364957?sid=101",
+   "title": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보...",
+   "desc": "지난 3분기 실적에서는 삼성전자향 개발 용역 매출이 분기 최대 규모를 기록하며 외형을 뒷받침했다.... 함께 삼성전자가 내년 1월 'CES 2027'에서 휴머노이드 공개를 추진하고, 내년 하반기 가전·반도체 생산라인에...",
+   "published": "2026-12-12T08:01+09:00",
+   "host": "www.hankyung.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/13/VD444D2G3FE6FG4TMNNEKMCPXU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "naver_url": "https://n.news.naver.com/mnews/article/023/0004014965?sid=101",
+   "title": "명품도 90% 싸게 살 수 있다... 백화점들이 내놓은 ‘보물찾기’",
+   "desc": "소형가전 등으로 확대했다. NC픽스도 라이프스타일·실생활 품목까지 매입 영역을 넓힐 계획이다. 일부 매장은 국내를 넘어 해외로 확장하고 있다. 신세계팩토리스토어는 지난 8월 라오스 대형 쇼핑몰에 약 400평 규모의...",
+   "published": "2026-12-12T08:01+09:00",
+   "host": "www.chosun.com",
+   "questions": [
+    "X1"
+   ],
+   "queries": [
+    "가전 시장 규모 국내"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.sentv.co.kr/article/view/sentv202612100199",
+   "naver_url": "https://www.sentv.co.kr/article/view/sentv202612100199",
+   "title": "[기획] TV 부진 속 하드웨어 내려놓은 삼성·LG…'플랫폼 전환' 승부수",
+   "desc": "삼성전자는 올해 3분기 영상디스플레이(VD)·생활가전(DA) 사업부에서 합산 2000억원의 영업손실을 냈다.... LG전자도 2016년 이후 출시된 스마트 TV·스마트 모니터에 탑재된 'LG채널'을 37개국으로 확대하며 채널 수를...",
+   "published": "2026-12-12T07:02+09:00",
+   "host": "www.sentv.co.kr",
+   "questions": [
+    "S1",
+    "S7",
+    "X3"
+   ],
+   "queries": [
+    "삼성전자 가전 실적",
+    "삼성전자 가전 출시",
+    "삼성전자 구독 가전 이용",
+    "중국 가전 한국 점유율"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1",
+    "S7",
+    "X3"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6384122",
+   "naver_url": "https://n.news.naver.com/mnews/article/421/0009341196?sid=101",
+   "title": "LG엔솔 사태에 보안 경각심 확산…삼성·LG, AI 가전도 보안 경쟁",
+   "desc": "삼성전자는 지난 2015년 스마트 TV에 녹스를 적용한 데 이어 2018년 출시된 일부 스마트 생활가전으로 적용 범위를 확대했다. 최근에는 프라이빗 블록체인 기술을 기반으로 연결된 기기들이 서로의 보안 상태를...",
+   "published": "2026-12-12T07:00+09:00",
+   "host": "www.news1.kr",
+   "questions": [
+    "S1",
+    "S3"
+   ],
+   "queries": [
+    "삼성전자 가전 인증 규제",
+    "삼성전자 가전 출시",
+    "삼성전자 스마트싱스 발표"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1",
+    "S3"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261211_0003905924",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014379234?sid=101",
+   "title": "TV·가전이 집을 움직인다…삼성·LG전자 'AI 홈' 정면승부 [미리보는 CE...",
+   "desc": "내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 'CES 2027'에서는 삼성전자와 LG전자를... 등 신제품을 공개한다. 특히 신형 TV에는 사용자의 의도와 상황을 파악하고 필요한 기능을 선제적으로...",
+   "published": "2026-12-12T07:00+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 신제품"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2660004",
+   "naver_url": "https://www.etoday.co.kr/news/view/2660004",
+   "title": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅",
+   "desc": "HR을 가전·반도체 생산라인에 시범 투입할 예정이다. 삼성전자의 국내외 100개 이상 생산라인 자동화... 부품사의 실적 폭발로 이어지는 공식은 이미 중국 시장에서 검증됐다. 김선봉 KB증권 연구원은 “올해 3분기 누적...",
+   "published": "2026-12-12T07:00+09:00",
+   "host": "www.etoday.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261211000707",
+   "naver_url": "https://www.newspim.com/news/view/20261211000707",
+   "title": "삼성發 로봇 랠리 오나…증권가가 찍은 수혜주는",
+   "desc": "따르면, 삼성전자는 내년 1월 6~9일 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES... 이에 증권가에서는 단순 테마성 접근보다 실제 공급망 진입 여부와 양산 능력, 실적 성장 가능성을 확인할...",
+   "published": "2026-12-12T07:00+09:00",
+   "host": "www.newspim.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612120700021",
+   "naver_url": "https://n.news.naver.com/mnews/article/032/0003488535?sid=101",
+   "title": "흔들리는 반도체, 비반도체가 코스피 구원투수 될까요[경제뭔데]",
+   "desc": "오후 3시30분 기준 SK하이닉스, 삼성전자, 삼성전자 우선주의 외국인 순매도액을 합치면 2조원이 넘습니다.... 같은 기간 은행, 건강관리, IT가전, 운송 업종의 비중은 회복됐습니다. 황산해 LS증권 연구원 등은 “자체...",
+   "published": "2026-12-12T07:00+09:00",
+   "host": "www.khan.co.kr",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261211000743",
+   "naver_url": "https://www.newspim.com/news/view/20261211000743",
+   "title": "中企 잇단 개인정보 유출 무방비...\"인력·예산 턱없이 부족\"",
+   "desc": "코웨이는 사고를 확인안 직후 비정상 접근 경로를 차단하고, 인증정보 및 서명키 교체 등 긴급 보안조치를... ◆ 정부 보안 규제·의무는 커지고 보안 솔루션·전문인력 도입은 한계 최근 개인정보 유출 사고는 보안...",
+   "published": "2026-12-12T07:00+09:00",
+   "host": "www.newspim.com",
+   "questions": [
+    "O1"
+   ],
+   "queries": [
+    "코웨이 인증 규제"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.ajunews.com/view/20261211143929002",
+   "naver_url": "https://www.ajunews.com/view/20261211143929002",
+   "title": "부활 시동 건 삼성 파운드리…수율·수익성은 숙제",
+   "desc": "반면 TSMC는 애플의 신형 아이폰 출시와 글로벌 빅테크의 AI 반도체 수요 확대에 힘입어 생산 물량과... 세부 내용은 내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에서 공개할 계획이다. 삼성전자는 지난 10월...",
+   "published": "2026-12-12T06:02+09:00",
+   "host": "www.ajunews.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 실적",
+    "삼성전자 가전 출시"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261211_0003905974",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014379212?sid=101",
+   "title": "\"AI 반도체 큰 장 선다\"…삼성·SK, 차세대 메모리 기술 경쟁 한눈에 [미...",
+   "desc": "삼성전자와 SK하이닉스, 마이크론 등 글로벌 메모리 3사를 비롯해 엔비디아, AMD, 인텔, 퀄컴, 미디어텍 등 주요 반도체 기업들이 이름을 올렸다. 전통적으로 TV와 생활가전 등 완제품 중심이었던 CES에서 AI 산업의...",
+   "published": "2026-12-12T06:00+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S1"
+   ],
+   "queries": [
+    "삼성전자 가전 AI 가전 전략"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [
+    "S1"
+   ],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.chosun.com/national/weekend/2026/12/12/UJJINSHRY5AZRKOIN65YQT2LP4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "naver_url": "https://n.news.naver.com/mnews/article/023/0004014895?sid=102",
+   "title": "시속 33㎞로 가는 느림보 여객선, 그 안은 세상 어느 곳보다 핫하다",
+   "desc": "아침 중국 상하이에 도착했다. 상하이 관광의 첫 목적지는 높이 468m의 랜드마크 동방명주 타워였다. TV... 아시아 최대 시장인 중국(114만5100명)의 6.4% 수준이다. 지난해 한국인 크루즈 관광객의 53%가 60대 이상이었고, 평균...",
+   "published": "2026-12-12T00:32+09:00",
+   "host": "www.chosun.com",
+   "questions": [
+    "X3"
+   ],
+   "queries": [
+    "중국 TV 한국 시장"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261208_0003899820",
+   "naver_url": "https://n.news.naver.com/mnews/article/003/0014379154?sid=101",
+   "title": "\"삼전닉스만 보면 놓친다\"…전문가 \"AI, 이제 '돈 버는 기업' 봐야\"",
+   "desc": "실제로 AI를 통해 수익을 내는 기업에 주목해야 한다는 설명이다. 최근 구독자 약 424만명의 유튜브 채널... SK하이닉스와 삼성전자는 앞으로 4~5년간 엄청난 황금기를 맞을 것으로 보고 있다\"고 말했다. 다만 AI 산업이...",
+   "published": "2026-12-12T00:00+09:00",
+   "host": "www.newsis.com",
+   "questions": [
+    "S7"
+   ],
+   "queries": [
+    "삼성전자 AI 구독"
+   ],
+   "also": [],
+   "cues": [],
+   "q_title": [],
+   "tier": "B",
+   "similar": []
+  }
+ ],
+ "stats_triage": {
+  "A": 1,
+  "B": 19,
+  "C": 0,
+  "similar": 0
+ },
+ "stats_excerpt": {
+  "대상": 1,
+  "ok": 1,
+  "실패": 0
+ }
+}
